@@ -1,0 +1,957 @@
+﻿ID_Pasien,Usia,Kode_Gigi,Diagnosis_Standar,Tindakan_Standar,Rahang,Sisi,Jenis_Gigi,Status_Gigi,Status_Kode_Gigi,Kategori_Perawatan
+PSN-0001,29.0,,Jacket Crown,Lem Jacket Crown,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Prostodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,4 (Kiri Bawah),Ortodonti,Kontrol Ortodonti,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0002,22.0,4 (Kiri Bawah),Sisa Akar,Ekstraksi,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,7 (Kiri Bawah),Ortodonti,Kontrol Ortodonti,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0002,22.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Pasang Behel RA,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,4 (Kiri Bawah),Ortodonti,Kontrol Ortodonti,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0003,18.0,4 (Kanan Bawah),Ortodonti,Ekstraksi,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,6 (Kanan Atas),Ortodonti,Tindakan Gigi 6,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Bracket,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Bracket,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Pasang Behel RB,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 2,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,6 (Kiri Bawah),Gangren Radiks (GR),Ekstraksi,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0003,18.0,4 (Kiri Bawah),Sisa Akar,Ekstraksi,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kawat NiTi,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0003,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0004,41.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0005,7.0,1 (Kanan Atas),Fraktur / Kecelakaan,Resep,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0006,14.0,6 (Kiri Bawah),Indikasi Cabut,Ekstraksi Ankilosis,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0006,14.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0007,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0008,31.0,,Tidak diketahui,Pumice,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Restoratif
+PSN-0009,8.0,"7 (Atas & Bawah), 6 (Atas & Bawah)",Gangren Pulpa (GP),Resep,Atas dan Bawah,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0009,8.0,6 (Bawah),Karies,Composite Resin (CR),Bawah,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0009,8.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0010,19.0,6 (Kiri Bawah),Kalkulus,Scaling,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0011,23.0,,Ortodonti,Pindah Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0011,23.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0011,23.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0011,23.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0011,23.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0011,23.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0012,51.0,7 (Kiri Bawah),Karies Dentin (KD),Ekstraksi,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0013,11.0,3 (Kiri Atas),Gangren Pulpa (GP),Ekstraksi,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0014,12.0,3 (Kiri Atas),Karies,Composite Resin (CR),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0014,12.0,3 (Kiri Atas),Karies,Composite Resin (CR),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0014,12.0,4 (Kiri Bawah),Abses,Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0014,12.0,4 (Kiri Bawah),Karies,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0014,12.0,3 (Kiri Atas),Karies,Composite Resin (CR),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0014,12.0,4 (Kiri Bawah),Karies,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0014,12.0,4 (Kiri Bawah),Karies,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0015,23.0,"1 (Kiri Atas), 2 (Kiri Atas)",Kalkulus,Scaling,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0016,11.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0016,11.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0017,20.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0018,,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0019,13.0,,Ortodonti,Pasang Scalling RA,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Buccal Tube,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,"6 (Kiri Bawah), 5 (Kiri Bawah), 4 (Kiri Bawah)",Ortodonti,Kontrol Ortodonti,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,5 (Kiri Bawah),Ortodonti,Kontrol Ortodonti,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Lem Bracket 2,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,5 (Kiri Bawah),Ortodonti,Kontrol Ortodonti,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0019,13.0,"6 (Kiri Bawah), 5 (Kiri Bawah), 3 (Kiri Bawah), 2 (Kiri Bawah), 1 (Kiri Bawah), 3 (Kanan Bawah), 4 (Kanan Bawah), 5 (Kanan Bawah)",Ortodonti,Kontrol Ortodonti,Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Ortodonti,Buka Behel RA,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0019,13.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0019,13.0,6 (Kiri Bawah),Karies Mengenai Pulpa (KMP),Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0020,23.0,1 (Kiri Bawah),Sisa Akar,Exo trk,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0021,17.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0021,17.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0022,10.0,2 (Kiri Atas),Karies,Resep,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0023,21.0,6 (Kiri Atas),Pulpa / Pulpitis Kronis (PK),Resep,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0023,21.0,6 (Kiri Bawah),Pulpa / Pulpitis Kronis (PK),Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0024,33.0,6 (Kiri Bawah),Karies Mengenai Pulpa (KMP),Ekstraksi,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0024,33.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0025,39.0,6 (Kiri Bawah),Pulpa / Pulpitis Kronis (PK),Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0025,39.0,6 (Kiri Bawah),Pulpa / Pulpitis Kronis (PK),Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0026,10.0,"IV (Kanan Atas), IV (Kiri Atas)",Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0027,34.0,8 (Kanan Bawah),Pulpitis Kronis (PK),Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0028,6.0,V (Kanan Atas),Mobilitas,Ekstraksi (Infiltrasi),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0029,2.0,"1 (Kanan Atas), 1 (Kiri Atas)",Fraktur Mahkota (FRK),Resep,Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0030,34.0,7 (Kanan Bawah),Gangren Radiks (GR),Ekstraksi,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0030,34.0,,Kalkulus RA/RB,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0031,8.0,,Tidak diketahui,Ekstraksi (Chlor Ethyl),Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ekstraksi atau Bedah Mulut
+PSN-0032,30.0,,Mobilitas,Ekstraksi,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ekstraksi atau Bedah Mulut
+PSN-0032,30.0,"6, 7, 8",Poket Periodontal,Resep,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Periodontal
+PSN-0032,30.0,8,Poket Periodontal,Resep,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Periodontal
+PSN-0033,49.0,4 (Bawah),Mobilitas,Resep,Bawah,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Periodontal
+PSN-0034,7.0,I (Atas),Tidak diketahui,Ekstraksi (Chlor Ethyl),Atas,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0035,24.0,,Ortodonti,Pindah Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0035,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0036,21.0,6 (Kanan Bawah),Pulpitis Kronis (PK),Resep (3x),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0036,21.0,8 (Kanan Bawah),Erupsi,Resep (3x),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0037,15.0,"2, 1 (Kanan Bawah)",Tidak diketahui,Composite Resin (CR),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0037,15.0,"1, 2 (Kiri Bawah)",Tidak diketahui,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0038,33.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0038,33.0,6 (Kanan Bawah),Gangren Radiks (GR),Ekstraksi,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0039,26.0,6 (Kanan Atas),Tidak diketahui,Resep,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0039,26.0,6 (Kiri Atas),Hiperemi Pulpa (HP),Resep,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0039,26.0,7 (Kiri Bawah),Gangren Radiks (GR),Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0040,8.0,1 (Kanan Bawah),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0041,23.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0041,23.0,"IV (Kanan Bawah), IV (Kiri Bawah)",Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0041,23.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0042,24.0,"7, 6 (Kanan Bawah)",Pulpitis Kronis (PK),Arsen,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0042,24.0,"6, 7 (Kiri Atas)",Gangren Radiks (GR),Resep,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0043,21.0,6 (Kiri Atas),Pulpitis Kronis (PK),Arsen,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0043,21.0,"6 (Kiri Atas), 8 (Kanan Bawah)",Pulpitis Kronis (PK),Pulpektomi,Atas dan Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0043,21.0,7 (Kiri Atas),Gangren Radiks (GR),BAP,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0044,6.0,V (Kiri Atas),Pulpitis Kronis (PK),Resep,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0045,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0045,18.0,"6 (Kanan Bawah), 6 (Kiri Bawah)",Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0046,22.0,8 (Kiri Atas),Erupsi,F/,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0047,20.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0048,30.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0049,58.0,7 (Kanan Bawah),Mobilitas,Ekstraksi,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0050,7.0,IV (Kanan Bawah),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0051,14.0,IV (Kiri Bawah),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0051,14.0,Ortho,Tidak diketahui,Pasang Behel RA,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0051,14.0,Ortho,Tidak diketahui,Lem Bracket 3,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0051,14.0,Ortho,Tidak diketahui,Lem Bracket 3,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0051,14.0,Ortho,Tidak diketahui,Lem Bracket 3,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0052,14.0,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0053,7.0,II (Kiri Atas),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0054,20.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0054,20.0,"4, 2 (Kanan Atas), 4 (Kiri Atas)",Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0055,6.0,"III, I (Kiri Atas)",Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0056,22.0,6 (Kanan Bawah),Pulpitis Kronis (PK),Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0056,22.0,,Erupsi,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0057,,6 (Kiri Bawah),Tidak diketahui,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0058,30.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0059,43.0,8 (Kanan Bawah),Gangren Radiks (GR),Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0060,5.0,IV (Kiri Bawah),Abses,Insisi Abses,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0061,17.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0061,17.0,"1, 1 (Kanan & Kiri Atas)",Tidak diketahui,Composite Resin (CR),Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0062,35.0,6 (Kanan Bawah),Gangren Radiks (GR),Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0062,35.0,6 (Kanan Bawah),Gangren Radiks (GR),Ekstraksi,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0062,35.0,5 (Kanan Bawah),Pulpitis Kronis (PK),P/,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0062,35.0,5 (Kanan Bawah),Tidak diketahui,P/,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0062,35.0,5 (Kanan Bawah),Tidak diketahui,Ekstraksi,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0062,35.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0063,7.0,"I, II (Kanan Atas)",Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0064,35.0,II (Kiri Atas),Fmb,Ekstraksi (Chlor Ethyl),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0065,7.0,7 (Kiri Atas),FP,Ekstraksi,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0066,24.0,5 (Kiri Atas),Pulpitis Kronis (PK),Arsen,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0066,24.0,5 (Kiri Atas),Pulpitis Kronis (PK),BAP,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0066,24.0,5 (Kiri Atas),Tidak diketahui,F/,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0067,4.0,V (Kiri Atas),Tidak diketahui,Buka Tambalan,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0068,,Ortho,Cekot,Pasang Behel RA/RB,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0068,,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0069,29.0,8 (Kanan Atas),Gangren Pulpa (GP),Ekstraksi,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0069,29.0,6 (Kanan Bawah),Hiperemi Pulpa (HP),Pulp Capping,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0070,14.0,"11, 21",Krix,Composite Resin (CR),Atas,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0070,14.0,2026-01-01 00:00:00,Hiperemi Pulpa (HP),Composite Resin (CR),Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Restoratif
+PSN-0070,14.0,1 (Kiri Bawah),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0070,14.0,Ortho,Tidak diketahui,Pasang Behel RB,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0070,14.0,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0070,14.0,Ortho,Tidak diketahui,Kontrol Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0070,14.0,Ortho,Tidak diketahui,Buka Behel,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0071,2.5,I (Kiri Atas),Abses,Insisi,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0072,23.0,15 (Kanan Atas),Perawatan Saluran Akar (PSA),Composite Resin (CR),Atas,Kanan,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0072,23.0,6 (Kanan Atas),Tidak diketahui,Composite Resin (CR),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0072,23.0,15 (Kanan Atas),Tidak diketahui,Composite Resin (CR),Atas,Kanan,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0072,23.0,67 (Kanan Bawah),Tidak diketahui,Polut,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0072,23.0,6 (Kanan Bawah),Gc,M,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0072,23.0,6 (Kanan Bawah),Gc,Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0072,23.0,16 (Kanan Atas),Gc,Ekstraksi,Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0072,23.0,6 (Kiri Atas),Pulpitis Kronis (PK),H (Treatment/Medikasi),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0072,23.0,6 (Kanan Bawah),Pulpitis Kronis (PK),H (Treatment/Medikasi),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0073,5.0,85 (Kanan Bawah),Kp,Arsen,Bawah,Kanan,Molar,Sulung,Teridentifikasi,Endodontik
+PSN-0073,5.0,1 (Kiri Bawah),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0073,5.0,6 (Kiri Atas),Tidak diketahui,Ekstraksi (Chlor Ethyl),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0073,5.0,6 (Kanan Atas),Tidak diketahui,Composite Resin (CR),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0073,5.0,6 (Kiri Bawah),Tidak diketahui,Calxyl,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0073,5.0,7 (Kanan Atas),Tidak diketahui,Calxyl,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0073,5.0,4 (Kiri Bawah),Tidak diketahui,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0073,5.0,7 (Kanan Atas),Kalkulus,CR (Tambalan ada lepas),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0073,5.0,5 (Kiri Bawah),Tidak diketahui,Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0073,5.0,6 (Kanan Atas),Tidak diketahui,RO,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0073,5.0,6 (Kanan Atas),Tidak diketahui,Arsen,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0073,5.0,7 (Kanan Atas),Tidak diketahui,Pulperil,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0073,5.0,7 (Kanan Atas),Tidak diketahui,Cresophen,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0073,5.0,6 (Kanan Atas),Tidak diketahui,Calxyl,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0074,33.0,14 (Kanan Atas 4),Pulpitis Kronis (PK),Arsen,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0074,33.0,25 (Kiri Atas 5),Pulpitis Kronis (PK),Arsen,Atas,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0074,33.0,27 (Kiri Atas 7),Tidak diketahui,Endodontik,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0074,33.0,24 (Kiri Atas 4),Tidak diketahui,Composite Resin (CR),Atas,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0074,33.0,"25, 28 (Kiri Atas 5, 8)",Pulpitis Kronis (PK),H (Treatment/Medikasi),Atas,Kiri,Molar dan Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0074,33.0,48 (Kanan Bawah 8),Gangren Pulpa (GP),Ekstraksi Ankilosis,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0074,33.0,15 (Kanan Atas 5),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0074,33.0,24 (Kiri Atas 4),Tidak diketahui,Composite Resin (CR),Atas,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0074,33.0,27 (Kiri Atas 7),Tidak diketahui,H (Treatment/Medikasi),Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0074,33.0,48 (Kanan Bawah 8),Pasca Ekstraksi,Kontrol Ortodonti,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0074,33.0,"14 (Kanan Atas 4), 27 (Kiri Atas 7)",Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan dan Kiri,Molar dan Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0074,33.0,36 (Kiri Bawah 6),Hiperemi Pulpa (HP),Resep,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0074,33.0,36 (Kiri Bawah 6),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0074,33.0,25 (Kiri Atas 5),Gigi Tiruan Sebagian (GTS),Cetak Gigi Tiruan,Atas,Kiri,Premolar,Permanen,Teridentifikasi,Prostodontik
+PSN-0074,33.0,,Gigi Tiruan Sebagian Lepasan (GTSL),Insersi Gigi Tiruan,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Prostodontik
+PSN-0074,33.0,"34, 35 (Kiri Bawah 4, 5)",Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0074,33.0,"34, 35 (Kiri Bawah 4, 5)",Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0074,33.0,All Regio,Kalkulus,Scaling,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Preventif
+PSN-0075,11.0,75 (Kiri Bawah V),Persistensi,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0075,11.0,45 (Kanan Bawah 5),Erupsi,Resep,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0076,51.0,27 (Kiri Atas 7),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0076,51.0,"16, 26 (Kanan & Kiri Atas 6)",Tidak diketahui,Arsen,Atas,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0076,51.0,"16, 26 (Kanan & Kiri Atas 6)",Tidak diketahui,Pulpektomi,Atas,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0076,51.0,"16, 26 (Kanan & Kiri Atas 6)",Tidak diketahui,Cresophen,Atas,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0076,51.0,"16, 26 (Kanan & Kiri Atas 6)",Tidak diketahui,Pengisian Saluran Akar,Atas,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0077,24.0,47 (Kanan Bawah 7),Abses,Resep,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0078,12.0,47 (Kanan Bawah 7),Impaksi,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0078,12.0,37 (Kiri Bawah 7),Pulpitis Kronis (PK),Arsen,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0078,12.0,36 (Kiri Bawah 6),Tidak diketahui,Pulpektomi,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0078,12.0,36 (Kiri Bawah 6),Tidak diketahui,Cresophen,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0078,12.0,36 (Kiri Bawah 6),Tidak diketahui,Pengisian Saluran Akar,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0078,12.0,36 (Kiri Bawah 6),Polip Pulpa,Kuretase Periodontal,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0078,12.0,36 (Kiri Bawah 6),Kalkulus,Resep,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0078,12.0,36 (Kiri Bawah 6),Tidak diketahui,Resep,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0078,12.0,37 (Kiri Bawah 7),Fraktur Mahkota (FRK),Ekstraksi,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0079,22.0,46 (Kanan Bawah 6),Gangren Radiks (GR),Resep,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0079,22.0,47 (Kanan Bawah 7),Pulpitis Kronis (PK),Resep,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0079,22.0,48 (Kanan Bawah 8),Erupsi,Resep,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0079,22.0,"47 (Kanan Bawah 7), 36 (Kiri Bawah 6)",Pulpitis Kronis (PK),Ekstraksi,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0079,22.0,"37 (Kiri Bawah 7), 47 (Kanan Bawah 7)",Gangren Radiks (GR),Ekstraksi,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0079,22.0,"47 (Kanan Bawah 7), 36 (Kiri Bawah 6)",Gangren Radiks (GR),Dressing,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0079,22.0,37 (Kiri Bawah 7),Pulpitis Kronis (PK),Pengisian Saluran Akar,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0080,31.0,All Regio (RA & RB),Ortodonti,Pasang Behel RA/RB,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Ortodontik
+PSN-0080,31.0,,Ortodonti,Lem Bracket 2 (Re-bonding Bracket),Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0080,31.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0080,31.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0081,19.0,17 (Kanan Atas 7),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0081,19.0,17 (Kanan Atas 7),Pulpitis Kronis (PK),Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0081,19.0,17 (Kanan Atas 7),Tidak diketahui,H (Mucocele/Treatment),Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0081,19.0,36 (Kiri Bawah 6),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0081,19.0,"47 (Kanan Bawah 7), 34 (Kiri Bawah 4)",Tidak diketahui,Arsen,Bawah,Kanan dan Kiri,Molar dan Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0082,46.0,16 (Kanan Atas 6),Tidak diketahui,Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0082,46.0,46 (Kanan Bawah 6),Pulpitis,Resep,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0083,21.0,,Pertama,Pasang Mutiara Gigi,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Pasang Behel RA/RB,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti Finishing,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0084,14.0,,Ortodonti,Buka Behel RA/RB,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Pasang Behel RA,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Lem Bracket 3,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Lem Bracket 2,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti Realign Lem Bracket,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0085,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0086,65.0,"18 (Kanan Atas 8), 48 (Kanan Bawah 8)",Gangren Pulpa (GP),Ekstraksi,Atas dan Bawah,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0086,65.0,16 (Kanan Atas 6),Tidak diketahui,Ekstraksi,Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0086,65.0,37 (Kiri Bawah 7),Gangren Radiks (GR),H (Treatment/Medikasi),Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0086,65.0,"51 (Kiri Atas 1/Susu), 31 (Kiri Bawah 1)",Gangren Pulpa (GP),Ekstraksi,Atas dan Bawah,Kanan dan Kiri,Insisivus,Permanen dan Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0086,65.0,31 (Kiri Bawah 1),Tidak diketahui,Arsen,Bawah,Kiri,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0086,65.0,41 (Kanan Bawah 1),Tidak diketahui,Composite Resin (CR),Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0086,65.0,35 (Kiri Bawah 5),Tidak diketahui,Pulpektomi,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0086,65.0,35 (Kiri Bawah 5),Tidak diketahui,Cresophen,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0086,65.0,35 (Kiri Bawah 5),Tidak diketahui,Pengisian Saluran Akar,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0086,65.0,13 (Kanan Atas 3),Mobilitas,Resep,Atas,Kanan,Kaninus,Permanen,Teridentifikasi,Periodontal
+PSN-0086,65.0,13 (Kanan Atas 3),Tidak diketahui,Ekstraksi,Atas,Kanan,Kaninus,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0086,65.0,47 (Kanan Bawah 7),Mobilitas,Resep,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0086,65.0,47 (Kanan Bawah 7),Gangren Pulpa (GP),Ekstraksi,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0086,65.0,16 (Kanan Atas 6),Tidak diketahui,Ekstraksi,Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0087,28.0,16 (Kanan Atas 6),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0087,28.0,16 (Kanan Atas 6),Pulpa,Eugenol,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0087,28.0,17 (Kanan Atas 7),Pulpa,Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0087,28.0,17 (Kanan Atas 7),Tidak diketahui,Pulperil,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0087,28.0,17 (Kanan Atas 7),Hiperemi Pulpa (HP),Cresophen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0087,28.0,17 (Kanan Atas 7),Tidak diketahui,Pengisian Saluran Akar,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0087,28.0,17 (Kanan Atas 7),Hiperemi Pulpa (HP),Resep,Atas,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0087,28.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0087,28.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0087,28.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0087,28.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0087,28.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0087,28.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0088,3.5,51 (Kiri Atas I/Susu),Abses,Resep,Atas,Kanan dan Kiri,Insisivus,Sulung,Teridentifikasi,Preventif
+PSN-0089,16.0,41 (Kanan Bawah 1),Hiperemi Pulpa (HP),Arsen,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0089,16.0,41 (Kanan Bawah 1),Tidak diketahui,Pulperil,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0089,16.0,41 (Kanan Bawah 1),Tidak diketahui,Cresophen,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0089,16.0,41 (Kanan Bawah 1),Tidak diketahui,Endodontik,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0089,16.0,All Regio,Kalkulus,Scaling,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Preventif
+PSN-0089,16.0,55 (Kiri Atas V/Susu),Pulpitis Kronis (PK),Resep,Atas,Kanan dan Kiri,Molar,Sulung,Teridentifikasi,Preventif
+PSN-0090,54.0,47 (Kanan Bawah 7),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0090,54.0,35 (Kiri Bawah 5),Mobilitas,Resep,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Periodontal
+PSN-0090,54.0,47 (Kanan Bawah 7),Poket Periodontal,Resep,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0090,54.0,35 (Kiri Bawah 5),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0090,54.0,35 (Kiri Bawah 5),Pulpitis Kronis (PK),Buka Tambalan,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0090,54.0,35 (Kiri Bawah 5),Pulpitis Kronis (PK),Arsen,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0090,54.0,Buka TS / 35,Tidak diketahui,Pulpektomi / Perawatan,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0090,54.0,35 (Kiri Bawah 5),Mobilitas,Ekstraksi,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0091,16.0,41 (Kanan Bawah 1),Hiperemi Pulpa (HP),Sinar,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0092,24.0,,Ortodonti (Pindah Puskesmas),Lem Bracket 3,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0092,24.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0093,41.0,17 (Kanan Atas 7),Tidak diketahui,Pulperil,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0093,41.0,17 (Kanan Atas 7),Tidak diketahui,Ekstraksi,Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0093,41.0,36 (Kiri Bawah 6),Kalkulus,Scaling,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0094,18.0,,Ortodonti,Pindah Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,16 (Kanan Atas 6),Pulpitis Kronis (PK),Buka Tambalan,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0094,18.0,26 (Kiri Atas 6),Tidak diketahui,Arsen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0094,18.0,16 (Kanan Atas 6),Tidak diketahui,Pulperil,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0094,18.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0095,16.0,"11, 22",Tidak diketahui,Pulp Capping,Atas,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0096,32.0,,Pulp Capping,Pulp Capping,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Restoratif
+PSN-0096,32.0,35 (Kiri Bawah 5),Tidak diketahui,Composite Resin (CR),Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0096,32.0,"16, 47 (Kanan Atas 6, Kanan Bawah 7)",Tidak diketahui,Composite Resin (CR),Atas dan Bawah,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0096,32.0,47 (Kanan Bawah 7),PC / Mob,Resep,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0097,29.0,,Protesa (Gigi Tiruan),Cetak Gigi Tiruan,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Prostodontik
+PSN-0097,29.0,,Protesa (Gigi Tiruan),Insersi Gigi Tiruan Sebagian Lepasan (GTSL),Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Prostodontik
+PSN-0098,22.0,,Ortodonti,Pasang Behel RA,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0099,39.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0099,39.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0099,39.0,6 (Kanan/Kiri Atas/Bawah 6),Ortodonti,Kontrol Ortodonti,Atas dan Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0099,39.0,5/5 (Atas/Bawah 5),Ortodonti,Buka Behel,Atas dan Bawah,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0099,39.0,15 (Kanan Atas 5),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0100,41.0,"38, 46 (Kiri Bawah 8, Kanan Bawah 6)",Kalkulus,Scaling,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0100,41.0,"36, 47 (Kiri Bawah 6, Kanan Bawah 7)",Pulpitis Kronis (PK),Pulperil,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0100,41.0,"36, 47 (Kiri Bawah 6, Kanan Bawah 7)",Tidak diketahui,Cresophen,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0100,41.0,"36, 47 (Kiri Bawah 6, Kanan Bawah 7)",Tidak diketahui,Pengisian Saluran Akar,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0100,41.0,47 (Kanan Bawah 7),Tidak diketahui,Pengisian Saluran Akar,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0101,27.0,"16, 28 (Kanan Atas 6, Kiri Atas 8)",Pulpitis Kronis (PK),H (Treatment/Medikasi),Atas,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0102,20.0,"11, 21 (Anterior Atas)",Jacket Crown,Preparasi / Pencetakan Jacket Crown,Atas,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Prostodontik
+PSN-0102,20.0,,Tidak diketahui,Insersi Jacket Crown,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Prostodontik
+PSN-0103,14.0,17 (Kanan Atas 7),Pulpitis Kronis (PK),Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0103,14.0,17 (Kanan Atas 7),Pulpitis Kronis (PK),Pulperil,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0103,14.0,17 (Kanan Atas 7),Tidak diketahui,Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0103,14.0,17 (Kanan Atas 7),Pulpitis Kronis (PK),Pulperil,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0104,19.0,17 (Kanan Atas 7),Protesa Patah,Penambahan Protesa,Atas,Kanan,Molar,Permanen,Teridentifikasi,Prostodontik
+PSN-0105,25.0,"18, 17, 47 (Kanan Atas 8, 7, Kanan Bawah 7)",Pulpitis Kronis (PK),H (Treatment/Medikasi),Atas dan Bawah,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0105,25.0,"18, 47 (Kanan Atas 8, Kanan Bawah 7)",Tidak diketahui,Ekstraksi,Atas dan Bawah,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0105,25.0,11 (Kanan Atas 1),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0105,25.0,17 (Kanan Atas 7),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0105,25.0,37 (Kiri Bawah 7),Gangren Pulpa (GP),Arsen,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0105,25.0,37 (Kiri Bawah 7),Pulpitis Kronis (PK),Dressing,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0105,25.0,37 (Kiri Bawah 7),Pulpitis Kronis (PK),Dressing,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0105,25.0,"37, 31 (Kiri Bawah 7, Kiri Bawah 1)",Tidak diketahui,Pengisian Saluran Akar,Bawah,Kiri,Insisivus dan Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0105,25.0,21 (Kiri Atas 1),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0105,25.0,17 (Kanan Atas 7),Tidak diketahui,Composite Resin (CR),Atas,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0105,25.0,17 (Kanan Atas 7),Tidak diketahui,Ekstraksi,Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0105,25.0,"61, 61 (Gigi Susu)",Gigi Tiruan Sebagian (GTS),Cetak Gigi Tiruan,Atas,Kiri,Insisivus,Sulung,Teridentifikasi,Prostodontik
+PSN-0106,23.0,36 (Kiri Bawah 6),Kalkulus,Scaling,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0106,23.0,36 (Kiri Bawah 6),Pulpitis Kronis (PK),Pulperil,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0106,23.0,36 (Kiri Bawah 6),Pulpitis Kronis (PK),Cresophen,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0106,23.0,36 (Kiri Bawah 6),Pulpitis Kronis (PK),Resep,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0106,23.0,36 (Kiri Bawah 6),Pulpitis Kronis (PK),Endodontik,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0106,23.0,38 (Kiri Bawah 8),Erupsi,Resep,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0107,40.0,"16 (Kanan Atas 6), 36 (Kiri Bawah 6)",Hiperemi Pulpa (HP),Composite Resin (CR),Atas dan Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0107,40.0,36 (Kiri Bawah 6),Kalkulus,Pulperil,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0107,40.0,36 (Kiri Bawah 6),Tidak diketahui,Endodontik,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0108,38.0,,Ortodonti,Ligasi,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0109,51.0,6 / 3 (Gigi 6 dan 3),Tidak diketahui,Arsen,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak teridentifikasi,Endodontik
+PSN-0110,36.0,"16, 55 (Kanan Atas 6, Gigi Susu 5)",Pulpitis Kronis (PK),H (Treatment/Medikasi),Atas,Kanan,Molar,Permanen dan Sulung,Teridentifikasi,Endodontik
+PSN-0110,36.0,"16, 55 (Kanan Atas 6, Gigi Susu 5)",Tidak diketahui,Composite Resin (CR),Atas,Kanan,Molar,Permanen dan Sulung,Teridentifikasi,Restoratif
+PSN-0110,36.0,55 (Gigi Susu 5),Pulpitis Kronis (PK),Pulperil,Atas,Kanan,Molar,Sulung,Teridentifikasi,Endodontik
+PSN-0110,36.0,55 (Gigi Susu 5),Pulpitis Kronis (PK),Cresophen,Atas,Kanan,Molar,Sulung,Teridentifikasi,Endodontik
+PSN-0110,36.0,55 (Gigi Susu 5),Tidak diketahui,Pengisian Saluran Akar,Atas,Kanan,Molar,Sulung,Teridentifikasi,Endodontik
+PSN-0111,7.0,IV (Gigi Susu Anterior IV),Pulpitis Kronis (PK),Trial,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sulung,Sebagian teridentifikasi,Restoratif
+PSN-0111,7.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0112,21.0,"13, 17 (Atas Kanan 3 & 7)",Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan,Kaninus dan Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0112,21.0,17 (Atas Kanan 7),Tidak diketahui,Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0112,21.0,17 (Atas Kanan 7),Tidak diketahui,Cresophen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0112,21.0,17 (Atas Kanan 7),Tidak diketahui,Eugenol,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0112,21.0,17 (Atas Kanan 7),Tidak diketahui,Buka Tambalan,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0113,53.0,62 (Gigi Susu / Anterior Bawah),Gigi Tiruan Sebagian Lepasan (GTSL),Cetak Gigi Tiruan,Atas dan Bawah,Kiri,Insisivus,Sulung,Teridentifikasi,Prostodontik
+PSN-0113,53.0,,Gigi Tiruan Sebagian Lepasan (GTSL),Insersi Gigi Tiruan,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Prostodontik
+PSN-0113,53.0,21 (Atas Kiri 1),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0114,40.0,18 (Atas Kanan 8),Pulpitis Kronis (PK),Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0114,40.0,21 (Atas Kiri 1),Hiperemi Pulpa (HP),Tambalan,Atas,Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0114,40.0,18 (Atas Kanan 8),Pulpitis Kronis (PK),Pulperil,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0114,40.0,18 (Atas Kanan 8),Pulpitis Kronis (PK),Cresophen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0114,40.0,18 (Atas Kanan 8),Tidak diketahui,Eugenol,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0114,40.0,17 (Atas Kanan 7),Pulpitis Kronis (PK),Resep,Atas,Kanan,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0114,40.0,17 (Atas Kanan 7),Mobilitas,Ekstraksi,Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0115,,36 (Bawah Kiri 6),Pulpitis Kronis (PK),Arsen,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0116,29.0,,Jacket Crown,Lem Jacket Crown,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Prostodontik
+PSN-0117,,"11, 21 (Atas Anterior)",Fraktur,Bor,Atas,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0117,,12 (Atas Kanan 2),Abses,Resep,Atas,Kanan,Insisivus,Permanen,Teridentifikasi,Preventif
+PSN-0118,30.0,"17, 47 (Atas Kanan 7, Bawah Kanan 7)",Poket Periodontal,Kuretase Periodontal,Atas dan Bawah,Kanan,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0119,38.0,36 (Bawah Kiri 6),Pulpitis Kronis (PK),Arsen,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0120,19.0,46 (Bawah Kanan 6),Pulpitis Kronis (PK),Arsen,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0120,19.0,"36, 46 (Bawah Kiri/Kanan 6)",Kalkulus,Arsen,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0120,19.0,"36, 46 (Bawah Kiri/Kanan 6)",Tidak diketahui,Ekstraksi Ankilosis,Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0121,13.0,11 (Atas Kanan 1),Mobilitas,Splint 321/123,Atas,Kanan,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0121,13.0,,Kontrol Splint,Resep,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Periodontal
+PSN-0121,13.0,,Buka Splint,Buka Splint,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Periodontal
+PSN-0121,13.0,35 (Bawah Kiri 5),Pasca Ekstraksi,H (Treatment/Medikasi),Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0122,54.0,36 (Bawah Kiri 6),Tidak diketahui,Bor,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0123,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0123,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0124,7.0,"71, 81 (insisivus sentral bawah kiri & kanan susu)",Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan dan Kiri,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0124,7.0,"52, 62 (insisivus lateral atas kanan & kiri susu)",Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan dan Kiri,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0125,6.5,"61, 62 (insisivus sentral & lateral atas kiri susu)",Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0126,32.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0127,5.0,52 (insisivus lateral atas kanan susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0127,5.0,71 (insisivus sentral bawah kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0127,5.0,81 (insisivus sentral bawah kanan susu),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0127,5.0,61 (insisivus sentral atas kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0127,5.0,82 (insisivus lateral bawah kanan susu),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0127,5.0,"74, 75 (molar pertama & kedua bawah kiri susu)",Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0128,16.0,38 (molar ketiga/bungsu bawah kiri permanen),Erupsi,Resep,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0128,16.0,26 (molar pertama atas kiri permanen),C,Scaling,Atas,Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0128,16.0,26 (molar pertama atas kiri permanen),C,Dressing,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0128,16.0,26 (molar pertama atas kiri permanen),C,Rengelman,Atas,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0129,7.5,"54, 55 (molar pertama & kedua atas kanan susu)",PR,Resep,Atas,Kanan,Molar,Sulung,Teridentifikasi,Preventif
+PSN-0129,7.5,"54, 55 (molar pertama & kedua atas kanan susu)",Tidak diketahui,Abses,Atas,Kanan,Molar,Sulung,Teridentifikasi,Periodontal
+PSN-0129,7.5,55 (molar kedua atas kanan susu),Gangren,Resep,Atas,Kanan,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0129,7.5,51 (insisivus sentral atas kanan susu),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kanan,Insisivus,Sulung,Teridentifikasi,Restoratif
+PSN-0129,7.5,81 (insisivus sentral bawah kanan susu),Tidak diketahui,Calxyl,Bawah,Kanan,Insisivus,Sulung,Teridentifikasi,Endodontik
+PSN-0129,7.5,83 (kaninus bawah kanan susu),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Kaninus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0129,7.5,64 (molar pertama atas kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0129,7.5,74 (molar pertama bawah kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0129,7.5,81 (insisivus sentral bawah kanan susu),Pulpitis Kronis (PK),Resep,Bawah,Kanan,Insisivus,Sulung,Teridentifikasi,Endodontik
+PSN-0129,7.5,81 (insisivus sentral bawah kanan susu),Me,Resep,Bawah,Kanan,Insisivus,Sulung,Teridentifikasi,Preventif
+PSN-0129,7.5,81 (insisivus sentral bawah kanan susu),Gangren Pulpa (GP),Ekstraksi,Bawah,Kanan,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0130,9.0,"73, 83 (kaninus bawah kiri & kanan susu)",Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan dan Kiri,Kaninus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0131,29.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0132,56.0,36 (molar pertama bawah kiri permanen),Poket Periodontal,Kuretase Periodontal,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0133,5.0,52 (insisivus lateral atas kanan susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0134,25.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0135,5.0,84 (molar pertama bawah kanan susu),Fmc,Bor,Bawah,Kanan,Molar,Sulung,Teridentifikasi,Restoratif
+PSN-0136,6.0,52 (insisivus lateral atas kanan susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0137,21.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0138,36.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0138,36.0,,Ortodonti,Pasang Behel RB,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Lem Bracket 2,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Lem Bracket 2,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Lem Bracket 3,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Lem Bracket Frontal,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0138,36.0,,Ortodonti,Buka Behel RB,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0139,6.0,"55, 65, 75, 85 (molar kedua atas & bawah, kanan & kiri susu)",Ny,Glass Ionomer Cement (GIC),Atas dan Bawah,Kanan dan Kiri,Molar,Sulung,Teridentifikasi,Restoratif
+PSN-0140,48.0,"15, 16 (premolar kedua & molar pertama atas kanan permanen)",Tidak diketahui,Glass Ionomer Cement (GIC),Atas,Kanan,Molar dan Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0140,48.0,15 (premolar kedua atas kanan permanen),Me,Resep,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0140,48.0,15 (premolar kedua atas kanan permanen),Me,Open Bur,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0140,48.0,15 (premolar kedua atas kanan permanen),Me,Pulpmel,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0140,48.0,15 (premolar kedua atas kanan permanen),Me,Cresophen,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0140,48.0,15 (premolar kedua atas kanan permanen),Tidak diketahui,Pengisian Saluran Akar,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0140,48.0,43 (kaninus bawah kanan permanen),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kanan,Kaninus,Permanen,Teridentifikasi,Restoratif
+PSN-0140,48.0,"43, 41, 31 (kaninus bawah kanan, insisivus sentral bawah kanan & kiri permanen)",Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kanan dan Kiri,Insisivus dan Kaninus,Permanen,Teridentifikasi,Restoratif
+PSN-0140,48.0,"41, 31 (insisivus sentral bawah kanan & kiri permanen)",Tidak diketahui,Pulpektomi,Bawah,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0140,48.0,"41, 31 (insisivus sentral bawah kanan & kiri permanen)",Tidak diketahui,Cresophen,Bawah,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0140,48.0,"41, 31 (insisivus sentral bawah kanan & kiri permanen)",Tidak diketahui,Pengisian Saluran Akar,Bawah,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0140,48.0,"41, 31 (insisivus sentral bawah kanan & kiri permanen)",Tidak diketahui,Composite Resin (CR),Bawah,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0140,48.0,46 (molar pertama bawah kanan permanen),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0141,36.0,16 (molar pertama atas kanan permanen),Pulpitis Kronis (PK),H (Treatment/Medikasi),Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0141,36.0,15 (premolar kedua atas kanan permanen),C,Resep,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0141,36.0,18 (molar ketiga/bungsu atas kanan permanen),Pulpitis Kronis (PK),Resep,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0141,36.0,18 (molar ketiga/bungsu atas kanan permanen),Gangren Pulpa (GP),Ekstraksi,Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0142,17.0,,Ortodonti,Pasang Behel RA/RB,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Lem Bracket 3,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,17 (molar kedua atas kanan permanen),Tidak diketahui,Pulpen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0142,17.0,17 (molar kedua atas kanan permanen),Pulpitis Kronis (PK),Cresophen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0142,17.0,17 (molar kedua atas kanan permanen),Me,Pengisian Saluran Akar,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0142,17.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Lem Bracket 1,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Ortodonti,Buka Behel RA/RB,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0142,17.0,,Retainer Ortodonti,Insersi Gigi Tiruan,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0143,19.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0144,21.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0145,27.0,35 (premolar kedua bawah kiri permanen),Hiperemi Pulpa (HP),Pulp Capping,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0146,19.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0147,20.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0148,21.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0148,21.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0149,23.0,35 (premolar kedua bawah kiri permanen),Pulpitis Kronis (PK),Arsen,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0149,23.0,35 (premolar kedua bawah kiri permanen),Pulpitis Kronis (PK),Pulperil,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0149,23.0,34 (premolar pertama bawah kiri permanen),Pulpitis Kronis (PK),Cresophen,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0149,23.0,34 (premolar pertama bawah kiri permanen),Pulpitis Kronis (PK),Pengisian Saluran Akar,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0150,10.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0150,10.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Arsen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0150,10.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Pulperil,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0150,10.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Cresophen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0150,10.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Pengisian Saluran Akar,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0151,64.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Arsen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0151,64.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Pulperil,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0151,64.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Cresophen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0151,64.0,"26, 26, 27, 36 (molar pertama & kedua atas kiri, molar pertama bawah kiri permanen)",Pulpitis Kronis (PK),Pengisian Saluran Akar,Atas dan Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0151,64.0,,Insersi,Ekstraksi,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Prostodontik
+PSN-0151,64.0,21 (insisivus sentral atas kiri permanen),Mobilitas,Ekstraksi,Atas,Kiri,Insisivus,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0152,,Calc; 27 (molar kedua atas kiri permanen),Kalkulus,Scaling,Atas,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0153,18.0,"Calc; 26, 26 (molar pertama atas kiri permanen)",Kalkulus,Scaling,Atas,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0154,53.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0155,8.0,64 (molar pertama atas kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0156,17.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0157,35.0,34 (premolar pertama bawah kiri permanen),Gangren Radiks (GR),Resep,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Periodontal
+PSN-0157,35.0,34 (premolar pertama bawah kiri permanen),Gangren Radiks (GR),Ekstraksi,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0158,29.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Arsen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0158,29.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Pulperil,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0158,29.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Cresophen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0159,24.0,31 (insisivus sentral bawah kiri permanen); Calc,Kalkulus,Arsen,Bawah,Kiri,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0159,24.0,31 (insisivus sentral bawah kiri permanen),Tidak diketahui,Calxyl,Bawah,Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0160,12.0,,Kalkulus,,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Periodontal
+PSN-0160,12.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Buka Tambalan,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0160,12.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Arsen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0160,12.0,"26, 61 (molar pertama atas kiri permanen & insisivus sentral atas kiri susu)",Tidak diketahui,Pulperil,Atas,Kiri,Insisivus dan Molar,Permanen dan Sulung,Teridentifikasi,Endodontik
+PSN-0160,12.0,"26, 61 (molar pertama atas kiri permanen & insisivus sentral atas kiri susu)",Tidak diketahui,Pulperil,Atas,Kiri,Insisivus dan Molar,Permanen dan Sulung,Teridentifikasi,Endodontik
+PSN-0161,15.0,37 (molar kedua bawah kiri permanen),Tidak diketahui,Arsen,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0162,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0163,27.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0164,20.0,Calc; 27 (molar kedua atas kiri permanen),Kalkulus,Scaling,Atas,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0164,20.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0165,20.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0166,62.0,26 (molar pertama atas kiri permanen),Kalkulus,Scaling,Atas,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0166,62.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Pulperil,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0166,62.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Cresophen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0166,62.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Endodontik,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0167,26.0,,Ortodonti,Cetak Retainer,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0167,26.0,,Retainer Ortodonti RA/RB,Insersi Gigi Tiruan,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0168,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0168,18.0,"27, 26, 21 (molar kedua atas kiri, molar pertama atas kiri & insisivus sentral atas kiri permanen)",Tidak diketahui,Arsen,Atas,Kiri,Insisivus dan Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0168,18.0,27 (molar kedua atas kiri permanen),Tidak diketahui,Dressing,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0168,18.0,27 (molar kedua atas kiri permanen),Pulpitis Kronis (PK),Pengisian Saluran Akar,Atas,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0169,41.0,26 (molar pertama atas kiri permanen),Gangren Radiks (GR),Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0170,37.0,"16, 26 (molar pertama atas kanan & atas kiri permanen)",Pulpitis Kronis (PK),Resep,Atas,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0170,37.0,17 (molar kedua atas kanan permanen),Pulpitis Kronis (PK),Resep,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0170,37.0,17 (molar kedua atas kanan permanen),Pulpitis Kronis (PK),Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0170,37.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0171,11.0,37 (molar kedua bawah kiri permanen),Kalkulus,Scaling,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0172,42.0,"16, 26, 36 (molar pertama atas kanan, atas kiri & bawah kiri permanen)",Kalkulus,Scaling,Atas dan Bawah,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0173,31.0,"46, 47 (molar pertama & kedua bawah kanan permanen)",Kalkulus,Scaling,Bawah,Kanan,Molar,Permanen,Teridentifikasi,Preventif
+PSN-0173,31.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0174,20.0,44 (premolar pertama bawah kanan permanen),Kalkulus,Scaling,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0174,20.0,,Pulperil + Tambalan Sementara (TS),Pulperil,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Endodontik
+PSN-0174,20.0,,Cresophen + Tambalan Sementara (TS),Cresophen,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Endodontik
+PSN-0174,20.0,44 (premolar pertama bawah kanan permanen),Tidak diketahui,Endodontik,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0175,42.0,27 (molar kedua atas kiri permanen),Pulpitis Kronis (PK),Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0175,42.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0176,67.0,17 (molar kedua atas kanan permanen),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0176,67.0,22 (insisivus lateral atas kiri permanen),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Insisivus,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0177,10.0,"26, 27 (molar pertama & kedua atas kiri permanen)",Pulpitis Kronis (PK),Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0177,10.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Arsen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0177,10.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Pulperil,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0177,10.0,"27, 26 (molar kedua & pertama atas kiri permanen)",Tidak diketahui,Arsen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0177,10.0,"27, 26 (molar kedua & pertama atas kiri permanen)",Tidak diketahui,Pengisian Saluran Akar,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0177,10.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Cresophen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0177,10.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Pengisian Saluran Akar,Atas,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0177,10.0,"27, 26 (molar kedua & pertama atas kiri permanen)",Tambalan,Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0178,48.0,31 (insisivus sentral bawah kiri permanen),Tidak diketahui,Gigi Tiruan Sebagian Lepasan (GTSL),Bawah,Kiri,Insisivus,Permanen,Teridentifikasi,Prostodontik
+PSN-0179,52.0,"33, 34 (kaninus & premolar pertama bawah kiri permanen)",Tidak diketahui,Composite Resin (CR),Bawah,Kiri,Kaninus dan Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0179,52.0,34 (premolar pertama bawah kiri permanen),Tidak diketahui,Pulperil,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0179,52.0,34 (premolar pertama bawah kiri permanen),Tidak diketahui,Endodontik,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0179,52.0,34 (premolar pertama bawah kiri permanen),Tidak diketahui,Endodontik,Bawah,Kiri,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0179,52.0,32; Calc,Kalkulus,Composite Resin (CR),Bawah,Kiri,Insisivus,Permanen,Teridentifikasi,Periodontal
+PSN-0179,52.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0179,52.0,26 (molar pertama atas kiri permanen),Pulpitis Kronis (PK),Arsen,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0179,52.0,73 (kaninus bawah kiri susu),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kiri,Kaninus,Sulung,Teridentifikasi,Restoratif
+PSN-0179,52.0,64 (molar pertama atas kiri susu),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kiri,Molar,Sulung,Teridentifikasi,Restoratif
+PSN-0179,52.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0179,52.0,61 (insisivus sentral atas kiri susu),Tidak diketahui,Composite Resin (CR),Atas,Kiri,Insisivus,Sulung,Teridentifikasi,Restoratif
+PSN-0179,52.0,32 (insisivus lateral bawah kiri permanen),Tidak diketahui,Composite Resin (CR),Bawah,Kiri,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0179,52.0,24 (premolar pertama atas kiri permanen),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0180,29.0,"21, 12 (insisivus sentral atas kiri & insisivus lateral atas kanan permanen)",Mobilitas,Resep,Atas,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Periodontal
+PSN-0181,19.0,"11, 12 (insisivus sentral & insisivus lateral atas kanan permanen)",Tidak diketahui,Composite Resin (CR),Atas,Kanan,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0182,21.0,"25, 26 (premolar kedua & molar pertama atas kiri permanen)",Gangren Radiks (GR),Ekstraksi,Atas,Kiri,Molar dan Premolar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0183,41.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0184,60.0,27 (molar kedua atas kiri permanen),Pulpitis Kronis (PK),Bor,Atas,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0185,44.0,27 (molar kedua atas kiri permanen),Mobilitas,Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0186,26.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0187,26.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0188,17.0,"Calc; 65, 85 (molar kedua atas kiri & bawah kanan susu)",Kalkulus,Scaling,Atas dan Bawah,Kanan dan Kiri,Molar,Sulung,Teridentifikasi,Preventif
+PSN-0189,26.0,,Tidak diketahui,,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0190,29.0,,Tidak diketahui,,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0191,6.0,61 (insisivus sentral atas kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0191,6.0,62 (insisivus lateral atas kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0191,6.0,83 (kaninus bawah kanan susu),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Kaninus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0191,6.0,"75, 85 (molar kedua bawah kiri & bawah kanan susu)",Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan dan Kiri,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0191,6.0,74 (molar pertama bawah kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0191,6.0,62 (insisivus lateral atas kiri susu),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Insisivus,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0192,58.0,"26, 27 (molar pertama & kedua atas kiri permanen)",Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0192,58.0,"23, 24 (kaninus & premolar pertama atas kiri permanen)",Gangren Radiks (GR),Ekstraksi,Atas,Kiri,Kaninus dan Premolar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0192,58.0,"33, 32, 31 (kaninus, insisivus lateral & insisivus sentral bawah kiri permanen)",Mobilitas,Ekstraksi,Bawah,Kiri,Insisivus dan Kaninus,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0192,58.0,54 (molar pertama atas kanan susu),Gangren Radiks (GR),Ekstraksi,Atas,Kanan,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0192,58.0,"41, 31, 32, 33, 34, 36, 37 (gigi anterior & posterior bawah kanan/kiri permanen)",Tidak diketahui,Gigi Tiruan Sebagian Lepasan (GTSL),Bawah,Kanan dan Kiri,Insisivus dan Kaninus dan Molar dan Premolar,Permanen,Teridentifikasi,Prostodontik
+PSN-0193,33.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0194,51.0,24 (premolar pertama atas kiri permanen),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Premolar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0194,51.0,"64, 65 (molar pertama & kedua atas kiri susu)",Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0194,51.0,23 (kaninus atas kiri permanen),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Kaninus,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0195,40.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Composite Resin (CR),Atas,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0196,45.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0197,65.0,15 (premolar kedua atas kanan permanen),Gangren Radiks (GR),Resep,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Periodontal
+PSN-0197,65.0,25 (premolar kedua atas kiri permanen),Gangren Radiks (GR),Ekstraksi,Atas,Kiri,Premolar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0198,37.0,28 (molar ketiga/bungsu atas kiri permanen),Impaksi,Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0198,37.0,28 (molar ketiga/bungsu atas kiri permanen),Impaksi,Ekstraksi Ankilosis,Atas,Kiri,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0199,35.0,"18, 17 (molar ketiga & kedua atas kanan permanen)",Gangren Radiks (GR),Resep,Atas,Kanan,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0200,64.0,Calc; 25 (premolar kedua atas kiri permanen),Kalkulus,Observasi,Atas,Kiri,Premolar,Permanen,Teridentifikasi,Periodontal
+PSN-0201,42.0,28 (molar ketiga/bungsu atas kiri permanen),Gangren Radiks (GR),Ekstraksi,Atas,Kiri,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0202,50.0,28 (molar ketiga/bungsu atas kiri permanen),Gangren Radiks (GR),Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0202,50.0,"65, 61 (molar kedua & insisivus sentral atas kiri susu)",Gangren Radiks (GR),Ekstraksi,Atas,Kiri,Insisivus dan Molar,Sulung,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0202,50.0,38 (molar ketiga/bungsu bawah kiri permanen),Pulpitis Kronis (PK),Resep,Bawah,Kiri,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0202,50.0,43 (kaninus bawah kanan permanen),Pulpitis Kronis (PK),Arsen,Bawah,Kanan,Kaninus,Permanen,Teridentifikasi,Endodontik
+PSN-0202,50.0,43 (kaninus bawah kanan permanen),Pulpitis Kronis (PK),Pulperil,Bawah,Kanan,Kaninus,Permanen,Teridentifikasi,Endodontik
+PSN-0202,50.0,43 (kaninus bawah kanan permanen),Tidak diketahui,Cresophen,Bawah,Kanan,Kaninus,Permanen,Teridentifikasi,Endodontik
+PSN-0202,50.0,43 (kaninus bawah kanan permanen),Tidak diketahui,Pengisian Saluran Akar,Bawah,Kanan,Kaninus,Permanen,Teridentifikasi,Restoratif
+PSN-0202,50.0,43 (kaninus bawah kanan permanen),Tidak diketahui,Composite Resin (CR),Bawah,Kanan,Kaninus,Permanen,Teridentifikasi,Restoratif
+PSN-0202,50.0,16 (molar pertama atas kanan permanen),Gangren Radiks (GR),Resep,Atas,Kanan,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0202,50.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0203,52.0,"27, 28; 16 (molar kedua & ketiga atas kiri, molar pertama atas kanan permanen)",Poket Periodontal,Resep,Atas,Kanan dan Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0203,52.0,16; 43 (molar pertama atas kanan & kaninus bawah kanan permanen),Gangren Pulpa (GP),Pulperil,Atas dan Bawah,Kanan,Kaninus dan Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0203,52.0,16; Calc,Kalkulus,Cresophen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0203,52.0,16 (molar pertama atas kanan permanen),Tidak diketahui,Endomethasone,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0203,52.0,16 (molar pertama atas kanan permanen),Tidak diketahui,Composite Resin (CR),Atas,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0204,49.0,16 (molar pertama atas kanan permanen),Pulpitis Kronis (PK),Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0204,49.0,16 (molar pertama atas kanan permanen),Tidak diketahui,Pulperil,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0204,49.0,16 (molar pertama atas kanan permanen),Tidak diketahui,Cresophen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0204,49.0,16 (molar pertama atas kanan permanen),Pulpitis Kronis (PK),Pengisian Saluran Akar,Atas,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0205,27.0,14 (premolar pertama atas kanan permanen),Pulpitis Kronis (PK),Arsen,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0206,47.0,"Calc; 14, 13 (premolar pertama & kaninus atas kanan permanen)",Kalkulus,Scaling,Atas,Kanan,Kaninus dan Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0206,47.0,14; 43 (premolar pertama atas kanan & kaninus bawah kanan permanen),Hiperemi Pulpa (HP),Pulperil,Atas dan Bawah,Kanan,Kaninus dan Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0206,47.0,14; 43 (premolar pertama atas kanan & kaninus bawah kanan permanen),Tidak diketahui,Cresophen,Atas dan Bawah,Kanan,Kaninus dan Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0206,47.0,14; 43 (premolar pertama atas kanan & kaninus bawah kanan permanen),Tidak diketahui,Pengisian Saluran Akar,Atas dan Bawah,Kanan,Kaninus dan Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0206,47.0,"11, 12, 13, 14, 15; 43 (gigi anterior & premolar atas kanan serta kaninus bawah kanan permanen)",Tidak diketahui,Composite Resin (CR),Atas dan Bawah,Kanan,Insisivus dan Kaninus dan Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0206,47.0,71 (insisivus sentral bawah kiri susu),Buka Tambalan,Resep,Bawah,Kiri,Insisivus,Sulung,Teridentifikasi,Restoratif
+PSN-0206,47.0,82; 16 (insisivus lateral bawah kanan susu & molar pertama atas kanan permanen),Tidak diketahui,Glass Ionomer Cement (GIC),Atas dan Bawah,Kanan,Insisivus dan Molar,Permanen dan Sulung,Teridentifikasi,Restoratif
+PSN-0206,47.0,71 (insisivus sentral bawah kiri susu),Pulpitis Kronis (PK),Resep,Bawah,Kiri,Insisivus,Sulung,Teridentifikasi,Endodontik
+PSN-0206,47.0,26 (molar pertama atas kiri permanen),Tidak diketahui,Composite Resin (CR),Atas,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0206,47.0,26 (molar pertama atas kiri permanen),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kiri,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0207,19.0,41 (insisivus sentral bawah kanan permanen),Tidak diketahui,BAP,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0207,19.0,41 (insisivus sentral bawah kanan permanen),Tidak diketahui,Arsen,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0207,19.0,41 (insisivus sentral bawah kanan permanen),Tidak diketahui,Pulperil,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0207,19.0,41 (insisivus sentral bawah kanan permanen),Buka Tambalan Sementara (TS),Resep,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Restoratif
+PSN-0207,19.0,41 (insisivus sentral bawah kanan permanen),Tidak diketahui,Pulperil,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0207,19.0,41 (insisivus sentral bawah kanan permanen),Tidak diketahui,Cresophen,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0207,19.0,41 (insisivus sentral bawah kanan permanen),Tidak diketahui,Endodontik,Bawah,Kanan,Insisivus,Permanen,Teridentifikasi,Endodontik
+PSN-0208,39.0,"65, 64 (molar kedua & pertama atas kiri susu)",Protesa (Gigi Tiruan),Cetak Gigi Tiruan RA/RB,Atas,Kiri,Molar,Sulung,Teridentifikasi,Prostodontik
+PSN-0208,39.0,"65, 64 (molar kedua & pertama atas kiri susu)",Tidak diketahui,Insersi Gigi Tiruan,Atas,Kiri,Molar,Sulung,Teridentifikasi,Prostodontik
+PSN-0209,25.0,16 (molar pertama atas kanan permanen),Tidak diketahui,Ekstraksi,Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0209,25.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0209,25.0,15 (premolar kedua atas kanan permanen),Tidak diketahui,Endomethasone,Atas,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0209,25.0,"16, 18 (molar pertama & ketiga atas kanan permanen)",Tidak diketahui,Arsen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0209,25.0,"18, 16 (molar ketiga & pertama atas kanan permanen)",Tidak diketahui,Pulperil,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0209,25.0,"18, 16, 17 (molar ketiga, pertama & kedua atas kanan permanen)",Tidak diketahui,Cresophen,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0209,25.0,"18, 16, 17 (molar ketiga, pertama & kedua atas kanan permanen)",Tidak diketahui,Pengisian Saluran Akar,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0209,25.0,"16, 17 (molar pertama & kedua atas kanan permanen)",Tidak diketahui,Pengisian Saluran Akar,Atas,Kanan,Molar,Permanen,Teridentifikasi,Endodontik
+PSN-0209,25.0,17 (molar kedua atas kanan permanen),Tidak diketahui,Pengisian Saluran Akar,Atas,Kanan,Molar,Permanen,Teridentifikasi,Restoratif
+PSN-0210,56.0,17 (molar kedua atas kanan permanen),Mobilitas,Resep,Atas,Kanan,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0210,56.0,17 (molar kedua atas kanan permanen),R. Interval,Ekstraksi (Infiltrasi),Atas,Kanan,Molar,Permanen,Teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0211,51.0,Calc; 43 (kaninus bawah kanan permanen),Kalkulus,Scaling,Bawah,Kanan,Kaninus,Permanen,Teridentifikasi,Preventif
+PSN-0211,51.0,Calc; 44 (premolar pertama bawah kanan permanen),Kalkulus,Scaling,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0211,51.0,Calc; 44; 18 (premolar pertama bawah kanan & molar ketiga/bungsu atas kanan permanen),Kalkulus,Scaling,Atas dan Bawah,Kanan,Molar dan Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0211,51.0,Calc; 83 (kaninus bawah kanan susu),Kalkulus,Scaling,Bawah,Kanan,Kaninus,Sulung,Teridentifikasi,Preventif
+PSN-0211,51.0,27 (molar kedua atas kiri permanen),Gangren Radiks (GR),Resep,Atas,Kiri,Molar,Permanen,Teridentifikasi,Periodontal
+PSN-0211,51.0,44 (premolar pertama bawah kanan permanen); Calc,Kalkulus,Composite Resin (CR),Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Periodontal
+PSN-0211,51.0,44 (premolar pertama bawah kanan permanen),Tidak diketahui,Composite Resin (CR),Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0211,51.0,Calc + 24 (premolar pertama atas kiri permanen),Kalkulus,Scaling,Atas,Kiri,Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0211,51.0,"24, 25 (premolar pertama & kedua atas kiri permanen)",Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kiri,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0212,32.0,Calc; 44; 45 (premolar pertama & kedua bawah kanan permanen),Kalkulus,Scaling,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Preventif
+PSN-0212,32.0,45 (premolar kedua bawah kanan permanen),Pulpitis Kronis (PK),Arsen,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0212,32.0,45 (premolar kedua bawah kanan permanen),Pulpitis Kronis (PK),Pulperil,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0212,32.0,45 (premolar kedua bawah kanan permanen),Pulpitis Kronis (PK),Cresophen,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Endodontik
+PSN-0212,32.0,45 (premolar kedua bawah kanan permanen),Pulpitis Kronis (PK),Pengisian Saluran Akar,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Restoratif
+PSN-0212,32.0,45 (premolar kedua bawah kanan permanen),Pulpitis Kronis (PK),Perawatan Poket Periodontal,Bawah,Kanan,Premolar,Permanen,Teridentifikasi,Periodontal
+PSN-0213,23.0,"21, 11 (insisivus sentral atas kiri & atas kanan permanen)",Ortodonti,Buka Behel,Atas,Kanan dan Kiri,Insisivus,Permanen,Teridentifikasi,Ortodontik
+PSN-0213,23.0,"12, 11 (insisivus lateral & insisivus sentral atas kanan permanen)",Tidak diketahui,Insersi Gigi Tiruan Sebagian Lepasan (GTSL),Atas,Kanan,Insisivus,Permanen,Teridentifikasi,Prostodontik
+PSN-0214,7.0,1 (Kanan Atas),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0214,7.0,1 (Kiri Bawah),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0214,7.0,1 (Kiri Bawah),Molar,Exo IW,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0214,7.0,4 (Kiri Bawah),mk,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0214,7.0,3 (Kanan Atas),mob (Mobilitas),Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0214,7.0,2 (Kiri Bawah),mob (Mobilitas),Ekstraksi (Chlor Ethyl),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0214,7.0,3 (Kiri Atas),mob (Mobilitas),Ekstraksi (Chlor Ethyl),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0215,7.0,1 (Kiri Bawah),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0216,23.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0217,18.0,6 (Kiri Bawah),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0218,31.0,6 (Kanan Bawah),Gangren Radiks (GR),Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0219,62.0,,Permata Gigi,Pasang Permata Gigi,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Restoratif
+PSN-0220,,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0220,,,Permata Gigi,Pasang Permata Gigi,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Restoratif
+PSN-0221,17.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0221,17.0,6 (Kanan Atas),Gangren Radiks (GR),Ekstraksi,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0221,17.0,7 (Kiri Atas),Hiperemi Pulpa (HP),Composite Resin (CR),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0221,17.0,5 (Kanan Atas),Gangren Radiks (GR),Ekstraksi,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0221,17.0,6 (Kanan Atas & Kiri Atas) / 6 (Kiri Bawah),(Tanda lingkaran/catatan kontrol),(Catatan tulisan tangan),Atas dan Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0222,58.0,3 (Kanan Atas),mob (Mobilitas),Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0223,26.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0224,8.0,2 (Kanan Atas) & 2 (Kiri Atas),mob (Mobilitas),Ekstraksi (Chlor Ethyl),Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0224,8.0,3 (Kanan Bawah),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0225,17.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0226,10.0,3 (Kanan Bawah),(Tanda diagram gigi III),Ekstraksi (Chlor Ethyl),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0226,10.0,4 (Kanan Atas),Mobilitas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0226,10.0,4 & 5 (Kiri Bawah),Hiperemi Pulpa (HP),Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0227,12.0,3 (Kanan Bawah),(Tanda diagram gigi III),Ekstraksi (Chlor Ethyl),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0228,5.67,4 (Kanan Atas) & 4 (Kiri Atas),(Tanda diagram gigi IV),Composite Resin (CR),Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0228,5.67,4 (Kiri Atas),(Tanda diagram gigi IV),Composite Resin (CR),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0228,5.67,4 (Kiri Bawah),(Tanda diagram gigi IV),Arsen,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0228,5.67,5 & 4 (Kiri Atas),(Tanda diagram gigi V & IV),Resep,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0228,5.67,4 (Kiri Atas),(Tanda diagram gigi IV),Resep,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0229,30.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0230,6.0,1 (Kanan Atas),Mobilitas Derajat 3,Ekstraksi Gigi Desidui,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0231,9.0,5 (Kiri Bawah),Radiks,Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0232,33.0,,Kalkulus,Buka Behel,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Periodontal
+PSN-0233,6.0,6 (Kanan Atas) & 6 (Kiri Atas),Erupsi,Resep,Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0234,20.0,Rahang Atas (RA),Ortodonti (Pasang Behel RA),Pasang Behel,Atas,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0234,20.0,,Ortodonti,Lem Bracket,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,4 (Kiri Bawah),Ortodonti,Kontrol Ortodonti,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Ganti Kawat NiTi,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0234,20.0,,Ortodonti,Buka Behel,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0235,32.0,8 & 7 (Kanan Bawah),Poket Periodontal,Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Periodontal
+PSN-0235,32.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0235,32.0,5 (Kanan Bawah),Pulpitis Kronis (PK),Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0235,32.0,5 (Kanan Bawah),Pulpitis Kronis (PK),Arsen,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0235,32.0,5 (Kanan Bawah),(Tanda diagram gigi 5 kanan bawah),Kontrol / Pembersihan,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0235,32.0,5 (Kanan Bawah),(Tanda diagram gigi 5 kanan bawah),Pulpitis Kronis (PK),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0235,32.0,5 (Kanan Bawah),Gangren Radiks (GR),Ekstraksi,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0236,16.0,8 (Kanan Bawah),Erupsi,Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0237,35.0,8 & 7 (Kanan Bawah),Pulpitis Kronis (PK),Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0238,21.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0238,21.0,7 & 8 (Kanan Bawah),Tanda diagram gigi 78 kanan bawah,Composite Resin (CR),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0239,40.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0240,7.0,5 (Kanan Atas),Tanda diagram gigi V kanan atas,Ekstraksi,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0240,7.0,4 (Kanan Atas),Tanda diagram gigi IV kanan atas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0241,16.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0241,16.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0242,16.0,2 (Kanan Atas) & 2 (Kiri Atas),Tanda diagram gigi 2 kanan atas & kiri atas,Perawatan Bengkak Gusi,Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Periodontal
+PSN-0243,9.0,3 (Kiri Bawah),Tanda diagram gigi III kiri bawah,Ekstraksi,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0243,9.0,6 (Kiri Bawah),Tanda diagram gigi 6 kiri bawah,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0243,9.0,6 (Kanan Bawah),Tanda diagram gigi 6 kanan bawah,Arsen,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0243,9.0,6 (Kanan Bawah),Tanda diagram gigi 6 kanan bawah,Pulperil,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0243,9.0,6 (Kiri Bawah),Tanda diagram gigi 6 kiri bawah,Arsen,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0243,9.0,6 (Kanan Bawah),Tanda diagram gigi 6 kanan bawah,Cresophen,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0243,9.0,6 (Kiri Bawah),Tanda diagram gigi 6 kiri bawah,Pulperil,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0243,9.0,6 (Kanan Bawah),Tanda diagram gigi 6 kanan bawah,Pengisian Saluran Akar,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0243,9.0,6 (Kiri Bawah),Tanda diagram gigi 6 kiri bawah,Cresophen,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0243,9.0,6 (Kiri Bawah),Tanda diagram gigi 6 kiri bawah,Pengisian Saluran Akar,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0244,20.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0245,52.0,1 (Kiri Bawah),Fraktur Mahkota (FRK),Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0245,52.0,1 (Kiri Atas),Tanda diagram gigi 1 kiri atas,Composite Resin (CR),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0245,52.0,1 (Kiri Bawah),Tanda diagram gigi 1 kiri bawah,Ekstraksi Ankilosis,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0245,52.0,1 (Kiri Bawah),Tanda diagram gigi 1 kiri bawah (5),Cetak Gigi Tiruan PA/RB,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Prostodontik
+PSN-0245,52.0,1 (Kiri Bawah),Tanda diagram gigi 1 kiri bawah,Insersi Gigi Tiruan,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Prostodontik
+PSN-0245,52.0,1 (Kiri Bawah),Frenulum,Resep,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Periodontal
+PSN-0245,52.0,1 (Kiri Bawah),Tanda diagram gigi 1 kiri bawah,Insersi Gigi Tiruan Sebagian Lepasan (GTSL),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Prostodontik
+PSN-0246,38.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0246,38.0,7 (Kanan Bawah),Mobilitas,Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Periodontal
+PSN-0247,23.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0248,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0249,48.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0249,48.0,7 (Kanan Bawah),Hiperemi Pulpa (HP),Composite Resin (CR),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0249,48.0,6 (Kiri Bawah),Tanda diagram gigi 6 kiri bawah,Ekstraksi,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0250,45.0,5 (Kanan Bawah),Pulpitis Kronis (PK),Arsen,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0251,12.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0251,12.0,5 (Kanan Bawah),Mobilitas,Ekstraksi (Chlor Ethyl),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0252,30.0,7 (Kanan Bawah),KP,Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0252,30.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0253,28.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0254,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0254,18.0,7 (Kanan Bawah) & 7 (Kiri Bawah),Tanda diagram gigi 7 kanan bawah & 7 kiri bawah,Composite Resin (CR),Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0255,25.0,1 (Kanan Atas) & 2 (Kiri Bawah),Tanda diagram gigi 1 kanan atas & 2 kiri bawah,Composite Resin (CR),Atas dan Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0255,25.0,2 (Kiri Bawah),Tanda diagram gigi 2 kiri bawah,Pulperil,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0255,25.0,8 (Kanan Atas),Gangren Radiks (GR),Resep,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0256,23.0,6 (Kiri Bawah),Pulpitis Kronis (PK),Arsen,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0256,23.0,6 (Kiri Bawah),Pulpitis Kronis (PK),Pulperil,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0256,23.0,6 (Kiri Bawah),Tanda diagram gigi 6 kiri bawah,Pengisian Saluran Akar,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0257,6.0,1 (Kanan Atas),Tanda diagram gigi I kanan atas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0258,23.0,1 (Kiri Bawah),Pulpitis Kronis (PK),Cresophen,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Endodontik
+PSN-0258,23.0,1 (Kiri Bawah),Tanda diagram gigi 1 kiri bawah,Pengisian Saluran Akar,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0258,23.0,1 (Kanan Atas) & 2 (Kiri Bawah),Tanda diagram gigi 1 kanan atas & 2 kiri bawah,Insersi Gigi Tiruan,Atas dan Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Prostodontik
+PSN-0258,23.0,2 (Kiri Bawah),Tanda diagram gigi 2 kiri bawah,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0258,23.0,2 (Kiri Bawah),Tanda diagram gigi 2 kiri bawah,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0258,23.0,2 (Kiri Bawah),Tanda diagram gigi 2 kiri bawah,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0258,23.0,2 (Kiri Bawah),Tanda diagram gigi 2 kiri bawah,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0258,23.0,2 (Kiri Bawah),Tanda diagram gigi 2 kiri bawah,Composite Resin (CR),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0259,36.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0259,36.0,6 (Kanan Bawah),Tanda diagram gigi 6 kanan bawah,Composite Resin (CR),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Restoratif
+PSN-0259,36.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0260,21.0,5 (Kanan Bawah),Pulpitis Kronis (PK),Resep,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0260,21.0,5 (Kanan Bawah),Gangren Radiks (GR),Ekstraksi,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0261,7.0,1 (Kiri Atas),Tanda diagram gigi I kiri atas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0261,7.0,2 (Kiri Atas),Tanda diagram gigi II kiri atas,Ekstraksi (Chlor Ethyl),Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0262,27.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0263,20.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0263,20.0,"7 (Kanan Bawah), 7 (Kiri Bawah), 7 & 8 (Kanan Atas)",Kalkulus,Scaling,Atas dan Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Preventif
+PSN-0264,19.0,,Perawatan,Pasang Kawat Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0264,19.0,,Perawatan,Pasang Kawat Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0265,26.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0266,16.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0267,6.0,1 (Kanan Atas),Tanda diagram gigi I kanan atas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0267,6.0,2 (Kiri Atas),Tanda diagram gigi II kiri atas,Gar,Atas,Kiri,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0267,6.0,2 (Kanan Atas),Tanda diagram gigi II kanan atas,Ekstraksi,Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0268,18.0,,Kalkulus,Scaling,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif
+PSN-0269,13.0,Rahang Atas (RA),Ortodonti,Pasang Behel RA,Atas,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,Rahang Atas (RA),Ortodonti,Kontrol Ortodonti,Atas,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,,Ortodonti,Kontrol Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik
+PSN-0269,13.0,Rahang Atas (RA),Ortodonti,Buka Behel RA,Atas,Tidak diketahui,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ortodontik
+PSN-0270,7.75,1 (Kanan Atas),Tanda diagram gigi I kanan atas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0270,7.75,2 (Kanan Atas),Tanda diagram gigi II kanan atas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut
+PSN-0270,7.75,1 (Kanan Atas),Tanda diagram gigi I kanan atas,Ekstraksi (Chlor Ethyl),Atas,Kanan,Tidak diketahui,Tidak diketahui,Sebagian teridentifikasi,Ekstraksi atau Bedah Mulut

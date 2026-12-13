@@ -1,0 +1,7 @@
+﻿Peringkat,Fitur,Mean_Absolute_SHAP
+1,Diagnosis_Standar,1.1001515
+2,Usia,0.47359863
+3,Rahang,0.29992518
+4,Sisi,0.2662746
+5,Status_Gigi,0.23370945
+6,Jenis_Gigi,0.18054803

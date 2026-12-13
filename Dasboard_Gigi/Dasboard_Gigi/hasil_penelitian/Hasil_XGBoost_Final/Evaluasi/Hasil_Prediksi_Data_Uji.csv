@@ -1,0 +1,190 @@
+﻿ID_Data,Usia,Diagnosis_Standar,Rahang,Sisi,Jenis_Gigi,Status_Gigi,Kategori_Aktual,Kategori_Prediksi,Status_Prediksi,Probabilitas_Ekstraksi_atau_Bedah_Mulut,Probabilitas_Endodontik,Probabilitas_Ortodontik,Probabilitas_Periodontal,Probabilitas_Preventif,Probabilitas_Prostodontik,Probabilitas_Restoratif
+DATA-0001,18.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0019844328,0.0022369581,0.022694154,0.0037228435,0.9641617,0.0020704735,0.0031293673
+DATA-0002,19.0,Kalkulus,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Preventif,Preventif,Benar,0.05405663,0.013851601,0.011669457,0.01641104,0.85993177,0.0062624877,0.037816986
+DATA-0003,11.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0060056285,0.0076455045,0.023249503,0.12416839,0.8004222,0.0061342176,0.032374553
+DATA-0004,11.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0060056285,0.0076455045,0.023249503,0.12416839,0.8004222,0.0061342176,0.032374553
+DATA-0005,23.0,Sisa Akar,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.5806787,0.123082995,0.022454007,0.02438708,0.06874726,0.022994202,0.1576558
+DATA-0006,21.0,Pulpa / Pulpitis Kronis (PK),Atas,Kiri,Tidak diketahui,Tidak diketahui,Preventif,Ekstraksi atau Bedah Mulut,Salah,0.38559508,0.34527832,0.011206628,0.008340073,0.15020077,0.014445611,0.084933504
+DATA-0007,21.0,Pulpa / Pulpitis Kronis (PK),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Preventif,Endodontik,Salah,0.33445334,0.44274634,0.009892917,0.005952493,0.13562189,0.0059800087,0.06535301
+DATA-0008,39.0,Pulpa / Pulpitis Kronis (PK),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Preventif,Endodontik,Salah,0.22930901,0.5818237,0.009058511,0.06552001,0.07087195,0.010007637,0.03340919
+DATA-0009,39.0,Pulpa / Pulpitis Kronis (PK),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Preventif,Endodontik,Salah,0.22930901,0.5818237,0.009058511,0.06552001,0.07087195,0.010007637,0.03340919
+DATA-0010,10.0,Mobilitas,Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.8206208,0.017539656,0.0070478567,0.07032235,0.013630885,0.0056254594,0.06521299
+DATA-0011,8.0,Tidak diketahui,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ekstraksi atau Bedah Mulut,Restoratif,Salah,0.055890765,0.03803154,0.2840693,0.12956333,0.16844101,0.034763154,0.28924087
+DATA-0012,21.0,Pulpitis Kronis (PK),Atas,Kiri,Tidak diketahui,Tidak diketahui,Endodontik,Endodontik,Benar,0.0843465,0.50422835,0.019417236,0.014501273,0.2523021,0.033941995,0.091262564
+DATA-0013,21.0,Pulpitis Kronis (PK),Atas dan Bawah,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Endodontik,Preventif,Salah,0.035355333,0.18178359,0.020266762,0.026596798,0.64660615,0.02842389,0.060967453
+DATA-0014,21.0,Gangren Radiks (GR),Atas,Kiri,Tidak diketahui,Tidak diketahui,Endodontik,Ekstraksi atau Bedah Mulut,Salah,0.9593624,0.0073989755,0.0035257593,0.0042740796,0.0047630672,0.0045447857,0.016130947
+DATA-0015,22.0,Erupsi,Atas,Kiri,Tidak diketahui,Tidak diketahui,Restoratif,Preventif,Salah,0.24131173,0.01746404,0.008951656,0.0057649226,0.6430203,0.010341503,0.07314584
+DATA-0016,20.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0017081494,0.003679362,0.011003722,0.0033567748,0.9726916,0.004773656,0.0027867493
+DATA-0017,17.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0018072679,0.0020264892,0.020782163,0.0034580566,0.9670911,0.0019232112,0.0029117272
+DATA-0018,17.0,Tidak diketahui,Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Restoratif,Restoratif,Benar,0.10164257,0.079506926,0.029646505,0.02211296,0.053807758,0.017710978,0.6955723
+DATA-0019,,Cekot,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Endodontik,Salah,0.06690593,0.5204856,0.029011492,0.032541446,0.2642276,0.01117912,0.07564885
+DATA-0020,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0021,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0022,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0023,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0024,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0025,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0026,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0027,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0028,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0029,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0030,,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.036078162,0.09702082,0.37349,0.03915832,0.09619927,0.059467897,0.2985855
+DATA-0031,29.0,Gangren Pulpa (GP),Atas,Kanan,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.9388145,0.021988172,0.0019143441,0.011529331,0.0060507283,0.0056247995,0.014078075
+DATA-0032,29.0,Hiperemi Pulpa (HP),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Restoratif,Restoratif,Benar,0.01883698,0.05371557,0.0020489865,0.018622212,0.014242854,0.007420067,0.8851133
+DATA-0033,12.0,Impaksi,Bawah,Kanan,Molar,Permanen,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.31804365,0.19847454,0.008904793,0.077045105,0.09724974,0.012378368,0.28790382
+DATA-0034,12.0,Pulpitis Kronis (PK),Bawah,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.013555082,0.8267825,0.002532903,0.026682999,0.07503087,0.0031905002,0.052225154
+DATA-0035,12.0,Tidak diketahui,Bawah,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.014292766,0.8163049,0.002349817,0.008591033,0.023749439,0.005106681,0.12960538
+DATA-0036,12.0,Tidak diketahui,Bawah,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.014292766,0.8163049,0.002349817,0.008591033,0.023749439,0.005106681,0.12960538
+DATA-0037,12.0,Tidak diketahui,Bawah,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.014292766,0.8163049,0.002349817,0.008591033,0.023749439,0.005106681,0.12960538
+DATA-0038,12.0,Polip Pulpa,Bawah,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.048294134,0.6996923,0.0019399285,0.0106618265,0.18382046,0.002433177,0.053158153
+DATA-0039,12.0,Kalkulus,Bawah,Kiri,Molar,Permanen,Periodontal,Preventif,Salah,0.025526281,0.08696228,0.0048125116,0.0924846,0.6247678,0.005834318,0.15961225
+DATA-0040,12.0,Tidak diketahui,Bawah,Kiri,Molar,Permanen,Preventif,Endodontik,Salah,0.014292766,0.8163049,0.002349817,0.008591033,0.023749439,0.005106681,0.12960538
+DATA-0041,12.0,Fraktur Mahkota (FRK),Bawah,Kiri,Molar,Permanen,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.3871267,0.23466481,0.0060923793,0.03348365,0.04347872,0.0076414356,0.28751227
+DATA-0042,31.0,Ortodonti,Tidak diketahui,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.010113369,0.0068698567,0.6880958,0.2652669,0.011554623,0.0051728943,0.012926497
+DATA-0043,31.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.010974717,0.004994515,0.8835442,0.017823163,0.024223736,0.035723433,0.022716256
+DATA-0044,31.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.010974717,0.004994515,0.8835442,0.017823163,0.024223736,0.035723433,0.022716256
+DATA-0045,31.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.010974717,0.004994515,0.8835442,0.017823163,0.024223736,0.035723433,0.022716256
+DATA-0046,21.0,Pertama,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Preventif,Salah,0.04413361,0.3472692,0.031199789,0.01098929,0.4357812,0.07452772,0.056099147
+DATA-0047,16.0,Hiperemi Pulpa (HP),Bawah,Kanan,Insisivus,Permanen,Restoratif,Restoratif,Benar,0.020583019,0.28683805,0.004402142,0.017018417,0.017118558,0.007895426,0.6461444
+DATA-0048,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0049,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0050,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0051,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0052,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0053,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0054,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0055,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0056,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0057,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0058,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0059,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0060,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0061,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0062,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0063,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0064,18.0,Pulpitis Kronis (PK),Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.009847769,0.9204644,0.0018294527,0.0073554465,0.03611324,0.0026857306,0.021704001
+DATA-0065,18.0,Tidak diketahui,Atas,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.030960573,0.72597814,0.004494835,0.009952428,0.025286963,0.014287753,0.18903928
+DATA-0066,18.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.027115056,0.8268856,0.002673926,0.007995929,0.013082038,0.0070777265,0.11516975
+DATA-0067,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0068,18.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.001331768,0.0007729765,0.99125165,0.00087330816,0.003317248,0.0008238586,0.0016291436
+DATA-0069,25.0,Pulpitis Kronis (PK),Atas dan Bawah,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.01514052,0.67459226,0.0033746164,0.026682198,0.20889151,0.011899512,0.059419412
+DATA-0070,25.0,Tidak diketahui,Atas dan Bawah,Kanan,Molar,Permanen,Ekstraksi atau Bedah Mulut,Restoratif,Salah,0.035969254,0.4037304,0.0040991865,0.018952634,0.05925299,0.035739355,0.4422562
+DATA-0071,25.0,Hiperemi Pulpa (HP),Atas,Kanan,Insisivus,Permanen,Restoratif,Restoratif,Benar,0.017571362,0.024987508,0.0032250574,0.0093508195,0.007834248,0.2399866,0.6970444
+DATA-0072,25.0,Hiperemi Pulpa (HP),Atas,Kanan,Molar,Permanen,Restoratif,Restoratif,Benar,0.01547265,0.02962452,0.0016386345,0.009357079,0.007750215,0.019263526,0.91689336
+DATA-0073,25.0,Gangren Pulpa (GP),Bawah,Kiri,Molar,Permanen,Endodontik,Ekstraksi atau Bedah Mulut,Salah,0.7765411,0.10000486,0.0049512093,0.03697117,0.032604754,0.012348955,0.036577925
+DATA-0074,25.0,Pulpitis Kronis (PK),Bawah,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.020287206,0.7323808,0.004693016,0.07036856,0.10885997,0.015019312,0.048391134
+DATA-0075,25.0,Pulpitis Kronis (PK),Bawah,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.020287206,0.7323808,0.004693016,0.07036856,0.10885997,0.015019312,0.048391134
+DATA-0076,25.0,Tidak diketahui,Bawah,Kiri,Insisivus dan Molar,Permanen,Endodontik,Endodontik,Benar,0.029481063,0.46875903,0.005301619,0.016034963,0.03027876,0.051905055,0.39823952
+DATA-0077,25.0,Hiperemi Pulpa (HP),Atas,Kiri,Insisivus,Permanen,Restoratif,Restoratif,Benar,0.016333535,0.011095263,0.0024901975,0.007852473,0.005041366,0.16320316,0.79398406
+DATA-0078,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Restoratif,Endodontik,Salah,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0079,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Ekstraksi atau Bedah Mulut,Endodontik,Salah,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0080,25.0,Gigi Tiruan Sebagian (GTS),Atas,Kiri,Insisivus,Sulung,Prostodontik,Prostodontik,Benar,0.0049429457,0.0020834238,0.0006240985,0.0014676553,0.0013700249,0.9847008,0.004811091
+DATA-0081,36.0,Pulpitis Kronis (PK),Atas,Kanan,Molar,Permanen dan Sulung,Endodontik,Endodontik,Benar,0.020200774,0.83494174,0.0026654724,0.051913597,0.059130453,0.012925363,0.01822264
+DATA-0082,36.0,Tidak diketahui,Atas,Kanan,Molar,Permanen dan Sulung,Restoratif,Endodontik,Salah,0.09279785,0.60728306,0.0052813087,0.05220385,0.03930753,0.07247422,0.1306522
+DATA-0083,36.0,Pulpitis Kronis (PK),Atas,Kanan,Molar,Sulung,Endodontik,Endodontik,Benar,0.03835557,0.54466945,0.004876777,0.10145819,0.16728383,0.11343396,0.029922241
+DATA-0084,36.0,Pulpitis Kronis (PK),Atas,Kanan,Molar,Sulung,Endodontik,Endodontik,Benar,0.03835557,0.54466945,0.004876777,0.10145819,0.16728383,0.11343396,0.029922241
+DATA-0085,36.0,Tidak diketahui,Atas,Kanan,Molar,Sulung,Endodontik,Prostodontik,Salah,0.106757164,0.1544167,0.0057397936,0.09501887,0.06486715,0.45899087,0.11420946
+DATA-0086,40.0,Pulpitis Kronis (PK),Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.011974,0.88349247,0.0019318378,0.059295926,0.0217521,0.0070248703,0.014528785
+DATA-0087,40.0,Hiperemi Pulpa (HP),Atas,Kiri,Insisivus,Permanen,Restoratif,Restoratif,Benar,0.027045565,0.013319588,0.0032837507,0.04140985,0.0055142967,0.23461224,0.6748147
+DATA-0088,40.0,Pulpitis Kronis (PK),Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.011974,0.88349247,0.0019318378,0.059295926,0.0217521,0.0070248703,0.014528785
+DATA-0089,40.0,Pulpitis Kronis (PK),Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.011974,0.88349247,0.0019318378,0.059295926,0.0217521,0.0070248703,0.014528785
+DATA-0090,40.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.064153574,0.66426647,0.004279303,0.085626386,0.020024752,0.04432516,0.11732435
+DATA-0091,40.0,Pulpitis Kronis (PK),Atas,Kanan,Molar,Permanen,Preventif,Endodontik,Salah,0.011974,0.88349247,0.0019318378,0.059295926,0.0217521,0.0070248703,0.014528785
+DATA-0092,40.0,Mobilitas,Atas,Kanan,Molar,Permanen,Ekstraksi atau Bedah Mulut,Periodontal,Salah,0.15970467,0.037364263,0.0035655843,0.7520532,0.018363677,0.009805227,0.019143367
+DATA-0093,,Fraktur,Atas,Kanan dan Kiri,Insisivus,Permanen,Restoratif,Endodontik,Salah,0.060329236,0.36480817,0.006978947,0.010552735,0.20792268,0.24004507,0.10936319
+DATA-0094,,Abses,Atas,Kanan,Insisivus,Permanen,Preventif,Preventif,Benar,0.065420516,0.09319171,0.0053110546,0.010163549,0.43405584,0.2927274,0.0991299
+DATA-0095,38.0,Pulpitis Kronis (PK),Bawah,Kiri,Molar,Permanen,Endodontik,Periodontal,Salah,0.012675759,0.3368678,0.0029555173,0.5906465,0.031902462,0.009205637,0.015746329
+DATA-0096,19.0,Pulpitis Kronis (PK),Bawah,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.019168446,0.66525,0.003270028,0.021709563,0.24821842,0.010304182,0.032079387
+DATA-0097,19.0,Kalkulus,Bawah,Kanan dan Kiri,Molar,Permanen,Endodontik,Preventif,Salah,0.012326335,0.035414275,0.0028677946,0.019036768,0.90818685,0.00705967,0.0151083255
+DATA-0098,19.0,Tidak diketahui,Bawah,Kanan dan Kiri,Molar,Permanen,Ekstraksi atau Bedah Mulut,Endodontik,Salah,0.016396575,0.84457994,0.0028855857,0.0040837205,0.022088014,0.016318953,0.09364716
+DATA-0099,13.0,Mobilitas,Atas,Kanan,Insisivus,Permanen,Restoratif,Ekstraksi atau Bedah Mulut,Salah,0.55441105,0.1110298,0.015574727,0.13912767,0.044978444,0.036372274,0.098505996
+DATA-0100,13.0,Kontrol Splint,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Periodontal,Endodontik,Salah,0.052950196,0.3574835,0.14168529,0.05987002,0.30797228,0.041586485,0.038452223
+DATA-0101,13.0,Buka Splint,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Periodontal,Endodontik,Salah,0.052950196,0.3574835,0.14168529,0.05987002,0.30797228,0.041586485,0.038452223
+DATA-0102,13.0,Pasca Ekstraksi,Bawah,Kiri,Premolar,Permanen,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.24750997,0.20240456,0.14333105,0.10409733,0.11778209,0.016082643,0.16879232
+DATA-0103,32.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0038009991,0.0034568182,0.0049072946,0.023156755,0.93373895,0.018841041,0.012098129
+DATA-0104,16.0,Erupsi,Bawah,Kiri,Molar,Permanen,Preventif,Preventif,Benar,0.02552753,0.038935907,0.0014931771,0.00666225,0.8817231,0.0015807443,0.044077273
+DATA-0105,16.0,C,Atas,Kiri,Molar,Permanen,Periodontal,Preventif,Salah,0.08607693,0.11884843,0.0042787394,0.026433077,0.5923733,0.0062041865,0.16578533
+DATA-0106,16.0,C,Atas,Kiri,Molar,Permanen,Endodontik,Preventif,Salah,0.08607693,0.11884843,0.0042787394,0.026433077,0.5923733,0.0062041865,0.16578533
+DATA-0107,16.0,C,Atas,Kiri,Molar,Permanen,Restoratif,Preventif,Salah,0.08607693,0.11884843,0.0042787394,0.026433077,0.5923733,0.0062041865,0.16578533
+DATA-0108,36.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0023875604,0.0020138125,0.003118019,0.015497006,0.96135503,0.011655665,0.003972952
+DATA-0109,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0110,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0111,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0112,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0113,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0114,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0115,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0116,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0117,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0118,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0119,36.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.008746474,0.0046549984,0.88478035,0.021930803,0.0354423,0.03078183,0.01366324
+DATA-0120,27.0,Hiperemi Pulpa (HP),Bawah,Kiri,Premolar,Permanen,Restoratif,Restoratif,Benar,0.010929712,0.04021412,0.0013179255,0.01754124,0.0041291537,0.008949066,0.9169188
+DATA-0121,20.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0017081494,0.003679362,0.011003722,0.0033567748,0.9726916,0.004773656,0.0027867493
+DATA-0122,18.0,Kalkulus,Atas,Kiri,Molar,Permanen,Preventif,Preventif,Benar,0.02196607,0.048358645,0.004561957,0.04313621,0.8404398,0.006424001,0.03511335
+DATA-0123,24.0,Kalkulus,Bawah,Kiri,Insisivus,Permanen,Endodontik,Preventif,Salah,0.020962484,0.043971233,0.00666512,0.13696574,0.67596745,0.07933717,0.036130793
+DATA-0124,24.0,Tidak diketahui,Bawah,Kiri,Insisivus,Permanen,Restoratif,Prostodontik,Salah,0.01246875,0.262493,0.0035957184,0.015050696,0.012935283,0.550184,0.1432725
+DATA-0125,62.0,Kalkulus,Atas,Kiri,Molar,Permanen,Preventif,Periodontal,Salah,0.11233319,0.034112863,0.003999115,0.7482384,0.07082397,0.014883774,0.015608738
+DATA-0126,62.0,Tidak diketahui,Atas,Kiri,Molar,Permanen,Endodontik,Ekstraksi atau Bedah Mulut,Salah,0.4609028,0.32355917,0.003784201,0.051270343,0.008996399,0.06947335,0.08201379
+DATA-0127,62.0,Tidak diketahui,Atas,Kiri,Molar,Permanen,Endodontik,Ekstraksi atau Bedah Mulut,Salah,0.4609028,0.32355917,0.003784201,0.051270343,0.008996399,0.06947335,0.08201379
+DATA-0128,62.0,Tidak diketahui,Atas,Kiri,Molar,Permanen,Endodontik,Ekstraksi atau Bedah Mulut,Salah,0.4609028,0.32355917,0.003784201,0.051270343,0.008996399,0.06947335,0.08201379
+DATA-0129,19.0,Tidak diketahui,Atas,Kanan,Insisivus,Permanen,Restoratif,Endodontik,Salah,0.025367336,0.5526741,0.0051404373,0.008045871,0.012518996,0.30222994,0.09402328
+DATA-0130,60.0,Pulpitis Kronis (PK),Atas,Kiri,Molar,Permanen,Endodontik,Endodontik,Benar,0.06814497,0.83613956,0.0022808274,0.059442326,0.009297073,0.011698848,0.012996333
+DATA-0131,26.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0013790372,0.0015279282,0.007673028,0.0033178236,0.9786839,0.004812654,0.0026056068
+DATA-0132,40.0,Tidak diketahui,Atas,Kiri,Molar,Permanen,Restoratif,Endodontik,Salah,0.061306737,0.56647366,0.0051716715,0.108752355,0.0225935,0.12261918,0.11308294
+DATA-0133,65.0,Gangren Radiks (GR),Atas,Kanan,Premolar,Permanen,Periodontal,Ekstraksi atau Bedah Mulut,Salah,0.67792296,0.0319627,0.001714029,0.2683527,0.0034964273,0.0060851984,0.01046598
+DATA-0134,65.0,Gangren Radiks (GR),Atas,Kiri,Premolar,Permanen,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.69049233,0.06715457,0.002304158,0.21395439,0.003971893,0.010745528,0.011377055
+DATA-0135,64.0,Kalkulus,Atas,Kiri,Premolar,Permanen,Periodontal,Periodontal,Benar,0.2073479,0.14807558,0.008130299,0.40973517,0.1423905,0.0380016,0.046318963
+DATA-0136,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Ekstraksi atau Bedah Mulut,Endodontik,Salah,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0137,25.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0014962307,0.0017334083,0.008422469,0.0036418845,0.9762635,0.005333121,0.0031093257
+DATA-0138,25.0,Tidak diketahui,Atas,Kanan,Premolar,Permanen,Endodontik,Restoratif,Salah,0.031680837,0.40082628,0.0034750274,0.010379949,0.030875534,0.09647546,0.42628688
+DATA-0139,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0140,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0141,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0142,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0143,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Endodontik,Endodontik,Benar,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0144,25.0,Tidak diketahui,Atas,Kanan,Molar,Permanen,Restoratif,Endodontik,Salah,0.051649023,0.5792244,0.0044395598,0.021409394,0.032263327,0.08487298,0.22614132
+DATA-0145,56.0,Mobilitas,Atas,Kanan,Molar,Permanen,Periodontal,Ekstraksi atau Bedah Mulut,Salah,0.51712906,0.010433022,0.0017221046,0.45448267,0.0038888121,0.0048320633,0.0075122346
+DATA-0146,56.0,R. Interval,Atas,Kanan,Molar,Permanen,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.4234261,0.3402683,0.0026759987,0.13111453,0.06035892,0.007882399,0.03427376
+DATA-0147,18.0,Hiperemi Pulpa (HP),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Restoratif,Restoratif,Benar,0.022216894,0.007828427,0.0034878585,0.0022890342,0.0052073863,0.0011173851,0.9578531
+DATA-0148,58.0,mob (Mobilitas),Atas,Kanan,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.9267764,0.02191867,0.0016316312,0.017394882,0.0027738998,0.00844225,0.02106232
+DATA-0149,17.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0018072679,0.0020264892,0.020782163,0.0034580566,0.9670911,0.0019232112,0.0029117272
+DATA-0150,12.0,(Tanda diagram gigi III),Bawah,Kanan,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Preventif,Salah,0.28415194,0.24298158,0.0059039486,0.027313245,0.3125492,0.0054396284,0.12166043
+DATA-0151,5.67,(Tanda diagram gigi IV),Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Restoratif,Ekstraksi atau Bedah Mulut,Salah,0.5510422,0.14899622,0.005605938,0.012879944,0.12174863,0.004643153,0.15508388
+DATA-0152,5.67,(Tanda diagram gigi IV),Atas,Kiri,Tidak diketahui,Tidak diketahui,Restoratif,Ekstraksi atau Bedah Mulut,Salah,0.79466563,0.09823487,0.00261227,0.0040725847,0.048528638,0.0021737756,0.049712196
+DATA-0153,5.67,(Tanda diagram gigi IV),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Endodontik,Ekstraksi atau Bedah Mulut,Salah,0.71305674,0.17194372,0.0031687783,0.0040052566,0.057282086,0.0018766727,0.048666697
+DATA-0154,5.67,(Tanda diagram gigi V & IV),Atas,Kiri,Tidak diketahui,Tidak diketahui,Preventif,Ekstraksi atau Bedah Mulut,Salah,0.79466563,0.09823487,0.00261227,0.0040725847,0.048528638,0.0021737756,0.049712196
+DATA-0155,5.67,(Tanda diagram gigi IV),Atas,Kiri,Tidak diketahui,Tidak diketahui,Preventif,Ekstraksi atau Bedah Mulut,Salah,0.79466563,0.09823487,0.00261227,0.0040725847,0.048528638,0.0021737756,0.049712196
+DATA-0156,6.0,Erupsi,Atas,Kanan dan Kiri,Tidak diketahui,Tidak diketahui,Preventif,Preventif,Benar,0.24852622,0.0068553,0.0029036,0.006671179,0.6150909,0.0024049247,0.11754784
+DATA-0157,52.0,Fraktur Mahkota (FRK),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Restoratif,Ekstraksi atau Bedah Mulut,Salah,0.50645405,0.112642914,0.012127619,0.085646175,0.009938518,0.016765488,0.25642523
+DATA-0158,52.0,Tanda diagram gigi 1 kiri atas,Atas,Kiri,Tidak diketahui,Tidak diketahui,Restoratif,Endodontik,Salah,0.27458447,0.54347575,0.007296657,0.04316825,0.049196478,0.013157069,0.06912133
+DATA-0159,52.0,Tanda diagram gigi 1 kiri bawah,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Restoratif,Salah,0.16299132,0.11168856,0.014964159,0.20480649,0.018037032,0.053757116,0.43375534
+DATA-0160,52.0,Tanda diagram gigi 1 kiri bawah (5),Bawah,Kiri,Tidak diketahui,Tidak diketahui,Prostodontik,Endodontik,Salah,0.16215394,0.70364344,0.0058625797,0.041401986,0.031475887,0.008104557,0.04735761
+DATA-0161,52.0,Tanda diagram gigi 1 kiri bawah,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Prostodontik,Restoratif,Salah,0.16299132,0.11168856,0.014964159,0.20480649,0.018037032,0.053757116,0.43375534
+DATA-0162,52.0,Frenulum,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Periodontal,Endodontik,Salah,0.16215394,0.70364344,0.0058625797,0.041401986,0.031475887,0.008104557,0.04735761
+DATA-0163,52.0,Tanda diagram gigi 1 kiri bawah,Bawah,Kiri,Tidak diketahui,Tidak diketahui,Prostodontik,Restoratif,Salah,0.16299132,0.11168856,0.014964159,0.20480649,0.018037032,0.053757116,0.43375534
+DATA-0164,18.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0019844328,0.0022369581,0.022694154,0.0037228435,0.9641617,0.0020704735,0.0031293673
+DATA-0165,12.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0060763317,0.008600922,0.025265492,0.13928615,0.7788894,0.0066661183,0.03521553
+DATA-0166,12.0,Mobilitas,Bawah,Kanan,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.77543306,0.032772243,0.0058513028,0.08480087,0.037881274,0.0048877043,0.058373477
+DATA-0167,28.0,Kalkulus,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Preventif,Preventif,Benar,0.0024121006,0.0029893175,0.014668976,0.008950036,0.9569804,0.010015113,0.0039840257
+DATA-0168,6.0,Tanda diagram gigi I kanan atas,Atas,Kanan,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.76534057,0.031227872,0.0033950154,0.013541704,0.027098257,0.0043501183,0.15504648
+DATA-0169,6.0,Tanda diagram gigi II kiri atas,Atas,Kiri,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.80517477,0.022874424,0.0038925346,0.0052893553,0.043903,0.005038357,0.11382751
+DATA-0170,6.0,Tanda diagram gigi II kanan atas,Atas,Kanan,Tidak diketahui,Tidak diketahui,Ekstraksi atau Bedah Mulut,Ekstraksi atau Bedah Mulut,Benar,0.75248224,0.032939024,0.0035810473,0.014283733,0.028583122,0.0045884857,0.16354235
+DATA-0171,13.0,Ortodonti,Atas,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.008543939,0.0022881345,0.97238535,0.0063367737,0.0018805094,0.000873607,0.007691717
+DATA-0172,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0173,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0174,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0175,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0176,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0177,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0178,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0179,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0180,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0181,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0182,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0183,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0184,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0185,13.0,Ortodonti,Atas,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.008543939,0.0022881345,0.97238535,0.0063367737,0.0018805094,0.000873607,0.007691717
+DATA-0186,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0187,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0188,13.0,Ortodonti,Tidak tercatat,Tidak tercatat,Tidak tercatat,Tidak tercatat,Ortodontik,Ortodontik,Benar,0.0012244642,0.00088064733,0.989331,0.00353263,0.0022941804,0.0008213853,0.0019156572
+DATA-0189,13.0,Ortodonti,Atas,Tidak diketahui,Tidak diketahui,Tidak diketahui,Ortodontik,Ortodontik,Benar,0.008543939,0.0022881345,0.97238535,0.0063367737,0.0018805094,0.000873607,0.007691717

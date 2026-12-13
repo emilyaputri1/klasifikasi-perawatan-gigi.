@@ -1,0 +1,33 @@
+{
+    "Status": "Berhasil",
+    "Model": "XGBoost + SMOTENC",
+    "Jumlah_Dataset": 956,
+    "Jumlah_Fitur": 6,
+    "Fitur": [
+        "Usia",
+        "Diagnosis_Standar",
+        "Rahang",
+        "Sisi",
+        "Jenis_Gigi",
+        "Status_Gigi"
+    ],
+    "Jumlah_Kelas": 7,
+    "Kategori": [
+        "Ekstraksi atau Bedah Mulut",
+        "Endodontik",
+        "Ortodontik",
+        "Periodontal",
+        "Preventif",
+        "Prostodontik",
+        "Restoratif"
+    ],
+    "Jumlah_Data_Uji": 189,
+    "Sumber_Data_Uji": "Pembagian data pertama / split pertama",
+    "Prediksi_Benar": 133,
+    "Prediksi_Salah": 56,
+    "Accuracy": 0.7037037037037037,
+    "Precision_Macro": 0.5538942209312191,
+    "Recall_Macro": 0.5297363092394148,
+    "F1_Macro": 0.5326298185206154,
+    "Jumlah_Pengulangan_Evaluasi": 20
+}

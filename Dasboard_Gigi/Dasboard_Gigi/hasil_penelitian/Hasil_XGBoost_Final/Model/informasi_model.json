@@ -1,0 +1,28 @@
+{
+    "Nama_Model": "XGBoost + SMOTENC",
+    "Jumlah_Data": 956,
+    "Jumlah_Fitur": 6,
+    "Fitur": [
+        "Usia",
+        "Diagnosis_Standar",
+        "Rahang",
+        "Sisi",
+        "Jenis_Gigi",
+        "Status_Gigi"
+    ],
+    "Target": "Kategori_Perawatan",
+    "Jumlah_Kelas": 7,
+    "Kategori_Target": [
+        "Ekstraksi atau Bedah Mulut",
+        "Endodontik",
+        "Ortodontik",
+        "Periodontal",
+        "Preventif",
+        "Prostodontik",
+        "Restoratif"
+    ],
+    "Jumlah_Data_Uji": 189,
+    "Metode_Pembagian": "Group Shuffle Split",
+    "Proporsi_Pembagian": "80:20",
+    "Penggunaan_Model": "Model final dari pembagian data pertama"
+}

@@ -1,0 +1,43 @@
+﻿Kategori,Fitur,Mean_Absolute_SHAP
+Ekstraksi atau Bedah Mulut,Usia,0.44005826115608215
+Ekstraksi atau Bedah Mulut,Diagnosis_Standar,0.7992959022521973
+Ekstraksi atau Bedah Mulut,Rahang,0.45368096232414246
+Ekstraksi atau Bedah Mulut,Sisi,0.26059937477111816
+Ekstraksi atau Bedah Mulut,Jenis_Gigi,0.0850854367017746
+Ekstraksi atau Bedah Mulut,Status_Gigi,0.21239592134952545
+Endodontik,Usia,0.1955706924200058
+Endodontik,Diagnosis_Standar,1.2697386741638184
+Endodontik,Rahang,0.11378678679466248
+Endodontik,Sisi,0.2679649293422699
+Endodontik,Jenis_Gigi,0.10014434158802032
+Endodontik,Status_Gigi,0.5101230144500732
+Ortodontik,Usia,0.44162407517433167
+Ortodontik,Diagnosis_Standar,1.5441151857376099
+Ortodontik,Rahang,0.48459097743034363
+Ortodontik,Sisi,0.6702058911323547
+Ortodontik,Jenis_Gigi,0.25831538438796997
+Ortodontik,Status_Gigi,0.12638899683952332
+Periodontal,Usia,0.8621321320533752
+Periodontal,Diagnosis_Standar,0.6572685241699219
+Periodontal,Rahang,0.4632250964641571
+Periodontal,Sisi,0.142634779214859
+Periodontal,Jenis_Gigi,0.12143655866384506
+Periodontal,Status_Gigi,0.21189910173416138
+Preventif,Usia,0.3339287340641022
+Preventif,Diagnosis_Standar,1.3609614372253418
+Preventif,Rahang,0.3187400698661804
+Preventif,Sisi,0.17681832611560822
+Preventif,Jenis_Gigi,0.11539632827043533
+Preventif,Status_Gigi,0.07103811204433441
+Prostodontik,Usia,0.7731282114982605
+Prostodontik,Diagnosis_Standar,1.0010206699371338
+Prostodontik,Rahang,0.2236068993806839
+Prostodontik,Sisi,0.20363497734069824
+Prostodontik,Jenis_Gigi,0.4712516665458679
+Prostodontik,Status_Gigi,0.349794864654541
+Restoratif,Usia,0.2687477171421051
+Restoratif,Diagnosis_Standar,1.0686674118041992
+Restoratif,Rahang,0.04184415191411972
+Restoratif,Sisi,0.14206546545028687
+Restoratif,Jenis_Gigi,0.11220671981573105
+Restoratif,Status_Gigi,0.15432697534561157
